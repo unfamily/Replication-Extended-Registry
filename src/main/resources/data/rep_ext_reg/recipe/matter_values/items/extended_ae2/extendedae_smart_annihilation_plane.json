@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "extendedae:smart_annihilation_plane"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:smart_annihilation_plane"

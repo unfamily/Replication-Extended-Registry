@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "the_bumblezone:honey_crystal_shards"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "the_bumblezone:honey_crystal_shards"

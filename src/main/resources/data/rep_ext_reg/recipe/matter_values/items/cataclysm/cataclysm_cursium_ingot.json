@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:cursium_ingot"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:cursium_ingot"

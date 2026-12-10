@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "evilcraft:spirit_portal"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:spirit_portal"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mekanism:reprocessed_fissile_fragment"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanism:reprocessed_fissile_fragment"

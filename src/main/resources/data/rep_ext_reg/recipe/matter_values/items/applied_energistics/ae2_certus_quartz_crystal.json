@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "ae2:certus_quartz_crystal"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ae2:certus_quartz_crystal"

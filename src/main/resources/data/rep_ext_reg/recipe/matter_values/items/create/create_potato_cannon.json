@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create:potato_cannon"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:potato_cannon"

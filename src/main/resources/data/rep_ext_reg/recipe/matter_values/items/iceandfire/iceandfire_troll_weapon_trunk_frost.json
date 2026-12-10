@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:troll_weapon_trunk_frost"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:troll_weapon_trunk_frost"

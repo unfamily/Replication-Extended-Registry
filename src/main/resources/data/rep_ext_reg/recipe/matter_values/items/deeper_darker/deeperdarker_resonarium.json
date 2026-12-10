@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "deeperdarker:resonarium"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:resonarium"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:powdered_cobalt"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:powdered_cobalt"

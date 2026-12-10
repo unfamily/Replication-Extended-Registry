@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "megacells:radioactive_cell_component"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "megacells:radioactive_cell_component"

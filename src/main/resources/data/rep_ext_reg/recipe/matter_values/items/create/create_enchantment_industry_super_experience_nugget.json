@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create_enchantment_industry:super_experience_nugget"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create_enchantment_industry:super_experience_nugget"

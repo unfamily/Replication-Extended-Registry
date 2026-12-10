@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "appflux:charged_redstone"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "appflux:charged_redstone"

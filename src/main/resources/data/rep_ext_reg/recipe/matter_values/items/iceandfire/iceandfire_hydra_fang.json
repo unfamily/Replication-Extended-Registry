@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:hydra_fang"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:hydra_fang"

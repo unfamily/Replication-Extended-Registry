@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "evilcraft:bucket_poison"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:bucket_poison"

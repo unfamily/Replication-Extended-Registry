@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "evilcraft:corrupted_tear"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:corrupted_tear"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "extendedae:circuit_cutter"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:circuit_cutter"

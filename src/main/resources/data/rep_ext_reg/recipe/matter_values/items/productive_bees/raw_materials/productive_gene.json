@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "productivebees:gene"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "productivebees:gene" },
   "matter": [

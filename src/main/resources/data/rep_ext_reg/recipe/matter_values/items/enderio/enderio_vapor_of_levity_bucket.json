@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:vapor_of_levity_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:vapor_of_levity_bucket"

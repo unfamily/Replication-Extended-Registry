@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:nutrient_distillation_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:nutrient_distillation_bucket"

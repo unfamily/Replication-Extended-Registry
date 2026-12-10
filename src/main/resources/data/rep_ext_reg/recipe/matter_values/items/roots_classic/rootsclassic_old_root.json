@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:old_root"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:old_root"

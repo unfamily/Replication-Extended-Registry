@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:witherite_ingot"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:witherite_ingot"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:rocket_fuel_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:rocket_fuel_bucket"

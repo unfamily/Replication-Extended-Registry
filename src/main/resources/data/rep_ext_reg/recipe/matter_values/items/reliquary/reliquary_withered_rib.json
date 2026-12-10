@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "reliquary:withered_rib"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "reliquary:withered_rib"

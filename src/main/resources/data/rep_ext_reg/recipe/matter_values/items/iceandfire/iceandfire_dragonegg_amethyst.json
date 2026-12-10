@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:dragonegg_amethyst"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:dragonegg_amethyst"

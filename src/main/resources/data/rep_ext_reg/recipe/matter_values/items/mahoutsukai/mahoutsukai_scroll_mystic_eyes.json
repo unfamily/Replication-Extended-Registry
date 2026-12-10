@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mahoutsukai:scroll_mystic_eyes"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mahoutsukai:scroll_mystic_eyes"

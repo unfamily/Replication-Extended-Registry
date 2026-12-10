@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create:polished_rose_quartz"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:polished_rose_quartz"

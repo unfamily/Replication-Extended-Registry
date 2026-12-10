@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:photovoltaic_plate"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:photovoltaic_plate"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "aquaculture:neptunium_nugget"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "aquaculture:neptunium_nugget"

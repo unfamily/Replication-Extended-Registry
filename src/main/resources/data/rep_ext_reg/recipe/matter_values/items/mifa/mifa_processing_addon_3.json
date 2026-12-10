@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mifa:processing_addon_3"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mifa:processing_addon_3"

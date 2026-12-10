@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create:wand_of_symmetry"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:wand_of_symmetry"

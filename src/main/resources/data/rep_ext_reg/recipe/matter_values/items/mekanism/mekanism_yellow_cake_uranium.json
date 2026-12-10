@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mekanism:yellow_cake_uranium"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanism:yellow_cake_uranium"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create:sweet_roll"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:sweet_roll"

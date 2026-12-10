@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mekanism:substrate"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanism:substrate"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "hostilenetworks:overworld_prediction"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "hostilenetworks:overworld_prediction"

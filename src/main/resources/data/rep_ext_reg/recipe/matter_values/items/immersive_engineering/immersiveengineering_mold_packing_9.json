@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:mold_packing_9"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:mold_packing_9"

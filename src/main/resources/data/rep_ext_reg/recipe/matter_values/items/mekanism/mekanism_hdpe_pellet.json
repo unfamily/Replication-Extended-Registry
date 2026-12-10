@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mekanism:hdpe_pellet"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanism:hdpe_pellet"

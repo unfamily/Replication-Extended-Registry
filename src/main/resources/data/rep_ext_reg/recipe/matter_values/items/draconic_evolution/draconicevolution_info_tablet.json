@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "draconicevolution:info_tablet"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "draconicevolution:info_tablet"

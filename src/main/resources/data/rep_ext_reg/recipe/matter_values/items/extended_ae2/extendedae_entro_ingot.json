@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "extendedae:entro_ingot"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:entro_ingot"

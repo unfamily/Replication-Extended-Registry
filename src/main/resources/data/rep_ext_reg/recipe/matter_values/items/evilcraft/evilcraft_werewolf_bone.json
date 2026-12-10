@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "evilcraft:werewolf_bone"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:werewolf_bone"

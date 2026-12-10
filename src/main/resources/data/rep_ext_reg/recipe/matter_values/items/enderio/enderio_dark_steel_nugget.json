@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:dark_steel_nugget"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:dark_steel_nugget"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:fused_quartz_d"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:fused_quartz_d"

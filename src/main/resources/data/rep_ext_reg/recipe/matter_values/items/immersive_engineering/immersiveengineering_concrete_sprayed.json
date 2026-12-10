@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:concrete_sprayed"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:concrete_sprayed"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:confusing_powder"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:confusing_powder"

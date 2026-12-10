@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "createaddition:cake_base"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "createaddition:cake_base"

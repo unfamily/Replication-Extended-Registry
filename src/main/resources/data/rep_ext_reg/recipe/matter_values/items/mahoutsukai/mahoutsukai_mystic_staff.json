@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mahoutsukai:mystic_staff"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mahoutsukai:mystic_staff"

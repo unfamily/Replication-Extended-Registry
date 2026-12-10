@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:prescient_crystal"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:prescient_crystal"

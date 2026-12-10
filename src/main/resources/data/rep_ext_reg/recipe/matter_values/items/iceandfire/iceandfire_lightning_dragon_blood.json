@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:lightning_dragon_blood"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:lightning_dragon_blood"

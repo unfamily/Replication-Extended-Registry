@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "actuallyadditions:empowered_oil_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "actuallyadditions:empowered_oil_bucket"

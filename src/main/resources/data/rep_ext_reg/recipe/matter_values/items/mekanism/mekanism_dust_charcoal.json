@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mekanism:dust_charcoal"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanism:dust_charcoal"

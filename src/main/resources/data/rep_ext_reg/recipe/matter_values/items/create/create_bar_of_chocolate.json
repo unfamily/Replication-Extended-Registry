@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create:bar_of_chocolate"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:bar_of_chocolate"

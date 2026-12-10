@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "draconicevolution:wyvern_bow"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "draconicevolution:wyvern_bow"

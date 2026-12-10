@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "deeperdarker:warden_carapace"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:warden_carapace"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "deeperdarker:crystallized_amber"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:crystallized_amber"

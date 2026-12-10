@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mekanismgenerators:fusion_fuel_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanismgenerators:fusion_fuel_bucket"

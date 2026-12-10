@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:stymphalian_bird_feather"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:stymphalian_bird_feather"

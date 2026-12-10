@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "actuallyadditions:restonia_crystal_cluster"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "actuallyadditions:restonia_crystal_cluster"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "draconicevolution:draconium_nugget"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "draconicevolution:draconium_nugget"

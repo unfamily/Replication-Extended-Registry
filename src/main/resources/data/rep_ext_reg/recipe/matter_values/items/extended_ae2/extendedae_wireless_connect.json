@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "extendedae:wireless_connect"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:wireless_connect"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "synergy:enderman_heart"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "synergy:enderman_heart" },
   "matter": [

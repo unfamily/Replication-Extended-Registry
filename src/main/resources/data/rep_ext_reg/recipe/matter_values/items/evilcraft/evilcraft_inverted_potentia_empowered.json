@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "evilcraft:inverted_potentia_empowered"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:inverted_potentia_empowered"

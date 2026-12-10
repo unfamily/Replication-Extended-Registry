@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:amphithere_skull"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:amphithere_skull"

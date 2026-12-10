@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:dust_saltpeter"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:dust_saltpeter"

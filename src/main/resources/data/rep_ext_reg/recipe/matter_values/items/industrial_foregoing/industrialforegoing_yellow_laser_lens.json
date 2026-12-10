@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "industrialforegoing:yellow_laser_lens"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "industrialforegoing:yellow_laser_lens"

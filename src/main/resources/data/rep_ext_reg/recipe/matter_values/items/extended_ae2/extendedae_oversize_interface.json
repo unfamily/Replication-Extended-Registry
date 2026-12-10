@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "extendedae:oversize_interface"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:oversize_interface"

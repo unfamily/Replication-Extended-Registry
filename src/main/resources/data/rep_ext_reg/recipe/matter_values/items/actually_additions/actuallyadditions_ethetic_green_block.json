@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "actuallyadditions:ethetic_green_block"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "actuallyadditions:ethetic_green_block"

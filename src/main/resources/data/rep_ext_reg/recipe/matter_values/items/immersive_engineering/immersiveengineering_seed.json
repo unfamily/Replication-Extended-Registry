@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:seed"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:seed"

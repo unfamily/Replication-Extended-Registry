@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "deeperdarker:heart_of_the_deep"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:heart_of_the_deep"

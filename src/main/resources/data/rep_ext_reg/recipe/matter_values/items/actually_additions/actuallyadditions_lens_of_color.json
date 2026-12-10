@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "actuallyadditions:lens_of_color"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "actuallyadditions:lens_of_color"

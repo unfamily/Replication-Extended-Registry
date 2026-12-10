@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create:brass_casing"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:brass_casing"

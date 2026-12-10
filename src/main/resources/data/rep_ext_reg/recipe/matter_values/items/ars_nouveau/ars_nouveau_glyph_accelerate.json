@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "ars_nouveau:glyph_accelerate"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ars_nouveau:glyph_accelerate"

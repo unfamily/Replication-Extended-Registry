@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:biodiesel_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:biodiesel_bucket"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "extendedae:machine_frame"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:machine_frame"

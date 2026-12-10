@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "oritech:super_ai_chip"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "oritech:super_ai_chip"

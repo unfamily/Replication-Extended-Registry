@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "extendedae:concurrent_processor_print"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:concurrent_processor_print"

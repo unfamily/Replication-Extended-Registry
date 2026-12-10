@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mekanism:ingot_refined_obsidian"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanism:ingot_refined_obsidian"

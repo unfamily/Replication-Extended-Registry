@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "industrialforegoing:fermented_ore_meat_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "industrialforegoing:fermented_ore_meat_bucket"

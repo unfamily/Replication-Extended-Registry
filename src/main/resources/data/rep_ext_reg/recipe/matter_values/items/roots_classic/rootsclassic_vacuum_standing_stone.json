@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:vacuum_standing_stone"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:vacuum_standing_stone"

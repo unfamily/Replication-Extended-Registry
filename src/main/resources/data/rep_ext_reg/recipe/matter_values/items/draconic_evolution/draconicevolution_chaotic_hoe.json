@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "draconicevolution:chaotic_hoe"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "draconicevolution:chaotic_hoe"

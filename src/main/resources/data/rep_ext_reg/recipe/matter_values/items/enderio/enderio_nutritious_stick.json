@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:nutritious_stick"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:nutritious_stick"

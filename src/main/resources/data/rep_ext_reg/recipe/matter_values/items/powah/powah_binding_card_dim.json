@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "powah:binding_card_dim"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "powah:binding_card_dim"

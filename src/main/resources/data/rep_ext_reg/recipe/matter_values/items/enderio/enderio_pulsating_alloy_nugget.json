@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:pulsating_alloy_nugget"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:pulsating_alloy_nugget"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "hostilenetworks:twilight_prediction"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "hostilenetworks:twilight_prediction"

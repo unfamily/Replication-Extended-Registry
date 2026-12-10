@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:tidal_claws"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:tidal_claws"

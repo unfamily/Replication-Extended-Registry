@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:stick_treated"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:stick_treated"

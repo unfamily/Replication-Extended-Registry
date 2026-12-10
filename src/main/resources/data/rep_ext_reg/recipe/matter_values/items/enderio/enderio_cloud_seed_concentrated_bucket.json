@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:cloud_seed_concentrated_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:cloud_seed_concentrated_bucket"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "evilcraft:blood_waxed_coal"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:blood_waxed_coal"

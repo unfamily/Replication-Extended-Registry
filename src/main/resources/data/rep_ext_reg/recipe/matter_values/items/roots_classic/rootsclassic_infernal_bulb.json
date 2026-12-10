@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:infernal_bulb"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:infernal_bulb"

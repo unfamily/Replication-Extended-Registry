@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:ice_dragon_heart"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:ice_dragon_heart"

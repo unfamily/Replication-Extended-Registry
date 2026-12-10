@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create_dragons_plus:blaze_upgrade_smithing_template"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create_dragons_plus:blaze_upgrade_smithing_template"

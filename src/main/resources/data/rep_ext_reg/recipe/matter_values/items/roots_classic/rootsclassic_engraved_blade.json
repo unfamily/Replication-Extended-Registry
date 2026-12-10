@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:engraved_blade"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:engraved_blade"

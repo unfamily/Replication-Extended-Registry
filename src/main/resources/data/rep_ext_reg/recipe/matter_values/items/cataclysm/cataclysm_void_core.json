@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:void_core"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:void_core"

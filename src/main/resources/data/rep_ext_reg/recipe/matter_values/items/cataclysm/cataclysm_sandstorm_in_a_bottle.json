@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:sandstorm_in_a_bottle"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:sandstorm_in_a_bottle"

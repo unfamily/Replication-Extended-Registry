@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:spell_powder"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:spell_powder"

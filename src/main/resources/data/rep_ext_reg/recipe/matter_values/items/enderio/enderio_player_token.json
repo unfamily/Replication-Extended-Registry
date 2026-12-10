@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:player_token"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:player_token"

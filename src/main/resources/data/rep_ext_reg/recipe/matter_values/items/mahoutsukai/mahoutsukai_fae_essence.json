@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mahoutsukai:fae_essence"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mahoutsukai:fae_essence"

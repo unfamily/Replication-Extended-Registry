@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "tombstone:receptacle_of_soul"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "tombstone:receptacle_of_soul"

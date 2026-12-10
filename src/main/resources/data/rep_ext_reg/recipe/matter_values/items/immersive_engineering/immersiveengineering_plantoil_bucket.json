@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:plantoil_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:plantoil_bucket"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "reliquary:lingering_potion"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "reliquary:lingering_potion"

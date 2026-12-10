@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:herbicide_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:herbicide_bucket"

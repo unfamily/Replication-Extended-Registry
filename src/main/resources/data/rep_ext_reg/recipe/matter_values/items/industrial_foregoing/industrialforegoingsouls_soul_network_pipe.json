@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "industrialforegoingsouls:soul_network_pipe"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "industrialforegoingsouls:soul_network_pipe"

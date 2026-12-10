@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:dragonbone"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:dragonbone"

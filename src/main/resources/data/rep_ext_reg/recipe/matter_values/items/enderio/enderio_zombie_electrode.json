@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:zombie_electrode"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:zombie_electrode"

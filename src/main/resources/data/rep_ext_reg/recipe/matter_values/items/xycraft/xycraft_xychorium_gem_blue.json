@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "xycraft_world:xychorium_gem_blue"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "xycraft_world:xychorium_gem_blue" },
   "matter": [

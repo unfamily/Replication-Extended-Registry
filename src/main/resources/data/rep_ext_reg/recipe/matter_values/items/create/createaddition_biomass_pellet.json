@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "createaddition:biomass_pellet"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "createaddition:biomass_pellet"

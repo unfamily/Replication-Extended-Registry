@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "oritech:quartz_dust"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "oritech:quartz_dust"

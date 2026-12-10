@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "ae2:name_press"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ae2:name_press"

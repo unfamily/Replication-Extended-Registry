@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "pneumaticcraft:printed_circuit_board"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "pneumaticcraft:printed_circuit_board"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "pneumaticcraft:aphorism_tile"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "pneumaticcraft:aphorism_tile"

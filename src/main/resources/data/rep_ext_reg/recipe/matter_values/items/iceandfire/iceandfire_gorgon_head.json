@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:gorgon_head"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:gorgon_head"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mahoutsukai:staff_emrys"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mahoutsukai:staff_emrys"

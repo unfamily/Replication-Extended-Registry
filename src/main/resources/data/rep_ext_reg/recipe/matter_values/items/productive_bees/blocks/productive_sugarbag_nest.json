@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "productivebees:sugarbag_nest"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "productivebees:sugarbag_nest" },
   "matter": [

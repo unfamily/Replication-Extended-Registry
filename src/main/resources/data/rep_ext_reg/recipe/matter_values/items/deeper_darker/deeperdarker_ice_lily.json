@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "deeperdarker:ice_lily"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:ice_lily"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "industrialforegoing:pink_laser_lens"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "industrialforegoing:pink_laser_lens"

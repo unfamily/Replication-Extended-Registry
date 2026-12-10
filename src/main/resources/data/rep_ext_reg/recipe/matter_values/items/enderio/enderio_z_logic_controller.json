@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:z_logic_controller"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:z_logic_controller"

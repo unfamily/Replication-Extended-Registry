@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:ignitium_upgrade_smithing_template"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:ignitium_upgrade_smithing_template"

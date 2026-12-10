@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:robot_wolf"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:robot_wolf"

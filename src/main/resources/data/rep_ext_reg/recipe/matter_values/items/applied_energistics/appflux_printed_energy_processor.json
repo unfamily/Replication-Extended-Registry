@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "appflux:printed_energy_processor"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "appflux:printed_energy_processor"

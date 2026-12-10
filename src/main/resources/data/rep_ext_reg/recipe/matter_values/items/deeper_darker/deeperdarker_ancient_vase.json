@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "deeperdarker:ancient_vase"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:ancient_vase"

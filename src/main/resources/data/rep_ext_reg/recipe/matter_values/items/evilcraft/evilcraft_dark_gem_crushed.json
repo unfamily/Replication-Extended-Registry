@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "evilcraft:dark_gem_crushed"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:dark_gem_crushed"

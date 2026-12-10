@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "pneumaticcraft:aerial_interface"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "pneumaticcraft:aerial_interface"

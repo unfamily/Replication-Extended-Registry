@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:component_electronic_adv"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:component_electronic_adv"

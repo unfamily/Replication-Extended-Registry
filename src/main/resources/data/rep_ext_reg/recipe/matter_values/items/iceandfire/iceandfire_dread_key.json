@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:dread_key"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:dread_key"

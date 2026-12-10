@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "industrialforegoing:ether_gas_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "industrialforegoing:ether_gas_bucket"

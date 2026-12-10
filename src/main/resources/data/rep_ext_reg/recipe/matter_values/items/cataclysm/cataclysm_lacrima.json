@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:lacrima"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:lacrima"

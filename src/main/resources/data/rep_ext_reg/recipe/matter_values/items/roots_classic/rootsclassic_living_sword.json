@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:living_sword"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:living_sword"

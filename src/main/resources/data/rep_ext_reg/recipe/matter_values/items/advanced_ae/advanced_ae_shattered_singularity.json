@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "advanced_ae:shattered_singularity"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "advanced_ae:shattered_singularity"

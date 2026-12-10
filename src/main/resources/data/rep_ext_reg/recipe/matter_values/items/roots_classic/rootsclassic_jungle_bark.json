@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:jungle_bark"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:jungle_bark"

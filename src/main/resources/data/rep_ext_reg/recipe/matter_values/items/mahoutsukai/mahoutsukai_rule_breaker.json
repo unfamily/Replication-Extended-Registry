@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mahoutsukai:rule_breaker"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mahoutsukai:rule_breaker"

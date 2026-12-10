@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "evilcraft:reinforced_undead_planks"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:reinforced_undead_planks"

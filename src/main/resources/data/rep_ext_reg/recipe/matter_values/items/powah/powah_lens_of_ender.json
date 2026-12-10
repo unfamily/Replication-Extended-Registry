@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "powah:lens_of_ender"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "powah:lens_of_ender"

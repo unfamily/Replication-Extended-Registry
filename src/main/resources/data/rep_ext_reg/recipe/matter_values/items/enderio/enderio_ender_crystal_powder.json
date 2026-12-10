@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:ender_crystal_powder"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:ender_crystal_powder"

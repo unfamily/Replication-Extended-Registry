@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "ae2:quantum_entangled_singularity"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ae2:quantum_entangled_singularity"

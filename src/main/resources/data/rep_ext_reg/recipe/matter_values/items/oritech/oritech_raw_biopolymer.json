@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "oritech:raw_biopolymer"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "oritech:raw_biopolymer"

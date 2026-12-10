@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "evilcraft:origins_of_darkness"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:origins_of_darkness"

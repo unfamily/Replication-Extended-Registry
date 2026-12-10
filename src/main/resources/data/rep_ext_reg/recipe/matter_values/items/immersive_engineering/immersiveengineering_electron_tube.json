@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:electron_tube"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:electron_tube"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "reliquary:frozen_core"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "reliquary:frozen_core"

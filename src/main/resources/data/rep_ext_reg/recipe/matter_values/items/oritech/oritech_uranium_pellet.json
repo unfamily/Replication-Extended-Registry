@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "oritech:uranium_pellet"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "oritech:uranium_pellet"

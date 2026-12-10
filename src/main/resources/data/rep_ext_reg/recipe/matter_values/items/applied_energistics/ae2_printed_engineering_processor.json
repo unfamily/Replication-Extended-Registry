@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "ae2:printed_engineering_processor"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ae2:printed_engineering_processor"

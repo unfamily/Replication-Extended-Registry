@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:dark_oak_bark"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:dark_oak_bark"

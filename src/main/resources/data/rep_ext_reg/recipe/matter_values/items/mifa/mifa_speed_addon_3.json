@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mifa:speed_addon_3"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mifa:speed_addon_3"

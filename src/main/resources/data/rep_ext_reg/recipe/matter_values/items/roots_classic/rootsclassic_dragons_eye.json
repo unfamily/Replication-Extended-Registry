@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:dragons_eye"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:dragons_eye"

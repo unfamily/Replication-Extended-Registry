@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:sea_serpent_scales_purple"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:sea_serpent_scales_purple"

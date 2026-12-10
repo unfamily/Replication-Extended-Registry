@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "reliquary:squid_beak"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "reliquary:squid_beak"

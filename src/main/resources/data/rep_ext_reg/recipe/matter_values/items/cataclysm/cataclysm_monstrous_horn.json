@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:monstrous_horn"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:monstrous_horn"

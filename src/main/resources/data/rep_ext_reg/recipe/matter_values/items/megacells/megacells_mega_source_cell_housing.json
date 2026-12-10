@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "megacells:mega_source_cell_housing"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "megacells:mega_source_cell_housing"

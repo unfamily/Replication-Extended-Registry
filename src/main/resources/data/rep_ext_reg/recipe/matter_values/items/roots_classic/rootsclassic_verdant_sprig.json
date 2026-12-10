@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:verdant_sprig"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:verdant_sprig"

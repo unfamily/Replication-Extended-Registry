@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "iceandfire:ghost_ingot"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:ghost_ingot"

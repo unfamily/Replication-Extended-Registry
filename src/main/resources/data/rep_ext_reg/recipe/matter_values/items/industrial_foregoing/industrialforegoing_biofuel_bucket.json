@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "industrialforegoing:biofuel_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "industrialforegoing:biofuel_bucket"

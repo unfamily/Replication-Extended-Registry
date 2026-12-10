@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create:builders_tea"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:builders_tea"

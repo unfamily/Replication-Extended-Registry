@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:big_item_filter"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:big_item_filter"

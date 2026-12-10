@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "reliquary:eye_of_the_storm"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "reliquary:eye_of_the_storm"

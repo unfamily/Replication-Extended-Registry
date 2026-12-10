@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "the_bumblezone:luminescent_wax_channel_white"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "the_bumblezone:luminescent_wax_channel_white"

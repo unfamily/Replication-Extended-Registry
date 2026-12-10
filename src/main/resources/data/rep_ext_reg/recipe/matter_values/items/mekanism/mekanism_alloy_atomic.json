@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mekanism:alloy_atomic"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanism:alloy_atomic"

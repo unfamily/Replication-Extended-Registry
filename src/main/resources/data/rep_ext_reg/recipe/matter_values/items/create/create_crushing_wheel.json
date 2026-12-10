@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create:crushing_wheel"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:crushing_wheel"

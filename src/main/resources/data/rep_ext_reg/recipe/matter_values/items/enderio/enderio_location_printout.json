@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:location_printout"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:location_printout"

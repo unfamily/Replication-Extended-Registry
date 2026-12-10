@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "deeperdarker:soul_crystal"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:soul_crystal"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create:experience_nugget"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:experience_nugget"

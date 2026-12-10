@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "extendedae:caner"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:caner"

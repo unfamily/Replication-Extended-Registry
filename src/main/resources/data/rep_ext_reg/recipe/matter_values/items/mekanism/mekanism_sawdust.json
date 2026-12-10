@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mekanism:sawdust"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanism:sawdust"

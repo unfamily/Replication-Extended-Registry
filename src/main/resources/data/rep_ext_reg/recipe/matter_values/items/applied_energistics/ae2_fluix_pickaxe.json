@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "ae2:fluix_pickaxe"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ae2:fluix_pickaxe"

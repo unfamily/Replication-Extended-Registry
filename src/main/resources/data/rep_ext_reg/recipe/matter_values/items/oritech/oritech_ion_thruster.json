@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "oritech:ion_thruster"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "oritech:ion_thruster"

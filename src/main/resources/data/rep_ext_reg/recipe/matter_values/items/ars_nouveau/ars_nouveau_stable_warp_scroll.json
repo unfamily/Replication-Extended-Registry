@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "ars_nouveau:stable_warp_scroll"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ars_nouveau:stable_warp_scroll"

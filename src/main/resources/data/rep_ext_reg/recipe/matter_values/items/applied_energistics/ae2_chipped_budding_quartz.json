@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "ae2:chipped_budding_quartz"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ae2:chipped_budding_quartz"

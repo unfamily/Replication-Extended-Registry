@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "extendedae:crystal_fixer"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:crystal_fixer"

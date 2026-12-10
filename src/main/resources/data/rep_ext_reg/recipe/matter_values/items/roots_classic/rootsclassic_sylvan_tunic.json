@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:sylvan_tunic"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:sylvan_tunic"

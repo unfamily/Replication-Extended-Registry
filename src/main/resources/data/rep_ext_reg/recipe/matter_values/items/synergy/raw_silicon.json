@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "synergy:raw_silicon"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "synergy:raw_silicon" },
   "matter": [

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "createaddition:honey_cake"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "createaddition:honey_cake"

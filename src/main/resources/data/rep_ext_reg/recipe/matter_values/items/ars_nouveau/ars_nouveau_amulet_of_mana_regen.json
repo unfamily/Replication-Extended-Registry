@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "ars_nouveau:amulet_of_mana_regen"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ars_nouveau:amulet_of_mana_regen"

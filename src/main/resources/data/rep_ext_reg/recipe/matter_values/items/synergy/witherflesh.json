@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "synergy:witherflesh"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "synergy:witherflesh" },
   "matter": [

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mekanism:bio_fuel"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanism:bio_fuel"

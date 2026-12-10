@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:black_steel_nugget"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:black_steel_nugget"

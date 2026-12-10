@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "ars_nouveau:bastion_pod"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ars_nouveau:bastion_pod"

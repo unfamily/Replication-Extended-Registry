@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "deeperdarker:bloom_berries"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:bloom_berries"

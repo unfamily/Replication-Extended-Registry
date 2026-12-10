@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:crystal_staff"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:crystal_staff"

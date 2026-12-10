@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "powah:ender_core"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "powah:ender_core"

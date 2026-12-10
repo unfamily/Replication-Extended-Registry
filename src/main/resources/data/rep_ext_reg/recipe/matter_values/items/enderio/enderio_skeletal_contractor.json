@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:skeletal_contractor"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:skeletal_contractor"

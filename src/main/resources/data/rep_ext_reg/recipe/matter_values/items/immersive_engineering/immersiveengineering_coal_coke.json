@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:coal_coke"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:coal_coke"

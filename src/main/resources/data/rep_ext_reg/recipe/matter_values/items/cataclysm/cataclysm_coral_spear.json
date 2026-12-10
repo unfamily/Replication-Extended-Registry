@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:coral_spear"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:coral_spear"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:koboleton_bone"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:koboleton_bone"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "actuallyadditions:empowered_canola_seed"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "actuallyadditions:empowered_canola_seed"

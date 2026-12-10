@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create_aquatic_ambitions:suspicious_rock"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create_aquatic_ambitions:suspicious_rock"

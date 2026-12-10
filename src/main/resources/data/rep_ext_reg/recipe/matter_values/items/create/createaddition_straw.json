@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "createaddition:straw"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "createaddition:straw"

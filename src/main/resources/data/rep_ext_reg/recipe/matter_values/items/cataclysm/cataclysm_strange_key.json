@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:strange_key"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:strange_key"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "enderio:soul_vial"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:soul_vial"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "extendedae:ex_drive"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:ex_drive"

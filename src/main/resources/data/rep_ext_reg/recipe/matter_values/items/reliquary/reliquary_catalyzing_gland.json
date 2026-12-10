@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "reliquary:catalyzing_gland"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "reliquary:catalyzing_gland"

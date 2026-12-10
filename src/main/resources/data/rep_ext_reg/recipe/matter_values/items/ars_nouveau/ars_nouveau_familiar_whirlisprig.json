@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "ars_nouveau:familiar_whirlisprig"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ars_nouveau:familiar_whirlisprig"

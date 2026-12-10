@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "cataclysm:chitin_claw"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:chitin_claw"

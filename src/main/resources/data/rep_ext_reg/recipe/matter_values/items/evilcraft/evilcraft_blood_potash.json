@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "evilcraft:blood_potash"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:blood_potash"

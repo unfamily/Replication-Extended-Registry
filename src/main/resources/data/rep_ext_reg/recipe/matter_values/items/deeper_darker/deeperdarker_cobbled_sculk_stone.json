@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "deeperdarker:cobbled_sculk_stone"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:cobbled_sculk_stone"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:ingot_hop_graphite"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:ingot_hop_graphite"

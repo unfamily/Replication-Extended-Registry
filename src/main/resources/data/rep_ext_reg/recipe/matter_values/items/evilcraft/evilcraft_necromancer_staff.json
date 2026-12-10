@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "evilcraft:necromancer_staff"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:necromancer_staff"

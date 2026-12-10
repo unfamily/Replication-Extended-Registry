@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "extendedae:assembler_matrix_crafter"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:assembler_matrix_crafter"

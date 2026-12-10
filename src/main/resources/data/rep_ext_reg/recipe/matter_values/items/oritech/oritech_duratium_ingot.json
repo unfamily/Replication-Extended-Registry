@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "oritech:duratium_ingot"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "oritech:duratium_ingot"

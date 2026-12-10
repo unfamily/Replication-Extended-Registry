@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "productivebees:spawn_egg_nomad_bee"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "productivebees:spawn_egg_nomad_bee" },
   "matter": [

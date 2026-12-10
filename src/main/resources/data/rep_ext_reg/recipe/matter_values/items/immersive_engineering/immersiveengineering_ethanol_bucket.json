@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "immersiveengineering:ethanol_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:ethanol_bucket"

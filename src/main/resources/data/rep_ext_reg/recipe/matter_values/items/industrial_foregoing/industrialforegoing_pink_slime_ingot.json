@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "industrialforegoing:pink_slime_ingot"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "industrialforegoing:pink_slime_ingot"

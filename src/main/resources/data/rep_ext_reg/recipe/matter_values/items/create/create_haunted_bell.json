@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "create:haunted_bell"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:haunted_bell"

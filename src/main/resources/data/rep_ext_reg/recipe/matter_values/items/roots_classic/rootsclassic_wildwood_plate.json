@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "rootsclassic:wildwood_plate"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:wildwood_plate"

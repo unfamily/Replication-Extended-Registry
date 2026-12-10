@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "mahoutsukai:scroll_boundary_tangible"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mahoutsukai:scroll_boundary_tangible"
