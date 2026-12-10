@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:bullet_armor_piercing"
-  },
+  "input": "immersiveengineering:bullet_armor_piercing",
   "matter": [
     {
       "type": "replication:earth",

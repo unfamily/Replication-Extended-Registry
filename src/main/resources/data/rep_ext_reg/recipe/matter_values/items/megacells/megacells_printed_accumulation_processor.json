@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "megacells:printed_accumulation_processor"
-  },
+  "input": "megacells:printed_accumulation_processor",
   "matter": [
     {
       "type": "replication:earth",

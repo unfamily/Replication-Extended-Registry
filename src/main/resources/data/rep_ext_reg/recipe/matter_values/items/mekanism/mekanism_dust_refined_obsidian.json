@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:dust_refined_obsidian"
-  },
+  "input": "mekanism:dust_refined_obsidian",
   "matter": [
     {
       "type": "replication:earth",

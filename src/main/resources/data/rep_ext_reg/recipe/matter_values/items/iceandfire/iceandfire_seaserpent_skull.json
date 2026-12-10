@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:seaserpent_skull"
-  },
+  "input": "iceandfire:seaserpent_skull",
   "matter": [
     {
       "type": "replication:organic",

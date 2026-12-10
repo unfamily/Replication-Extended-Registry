@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:chaotic_chestpiece"
-  },
+  "input": "draconicevolution:chaotic_chestpiece",
   "matter": [
     {
       "type": "replication:earth",

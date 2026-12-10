@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create_enchantment_industry:blaze_enchanter"
-  },
+  "input": "create_enchantment_industry:blaze_enchanter",
   "matter": [
     {
       "type": "replication:nether",

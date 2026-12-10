@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:ether_gas_bucket"
-  },
+  "input": "industrialforegoing:ether_gas_bucket",
   "matter": [
     {
       "type": "replication:earth",

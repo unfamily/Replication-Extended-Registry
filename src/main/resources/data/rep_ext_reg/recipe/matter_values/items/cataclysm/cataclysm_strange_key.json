@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:strange_key"
-  },
+  "input": "cataclysm:strange_key",
   "matter": [
     {
       "type": "replication:earth",

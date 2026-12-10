@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "pneumaticcraft:aerial_interface"
-  },
+  "input": "pneumaticcraft:aerial_interface",
   "matter": [
     {
       "type": "replication:earth",

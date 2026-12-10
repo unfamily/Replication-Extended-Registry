@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:sentient_ender"
-  },
+  "input": "enderio:sentient_ender",
   "matter": [
     {
       "type": "replication:earth",

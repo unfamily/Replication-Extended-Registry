@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:hippogryph_talon"
-  },
+  "input": "iceandfire:hippogryph_talon",
   "matter": [
     {
       "type": "replication:organic",

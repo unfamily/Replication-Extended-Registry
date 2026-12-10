@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_treasury_projection"
-  },
+  "input": "mahoutsukai:scroll_treasury_projection",
   "matter": [
     {
       "type": "replication:earth",

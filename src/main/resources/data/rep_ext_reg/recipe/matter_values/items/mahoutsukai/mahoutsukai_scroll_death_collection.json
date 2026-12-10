@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_death_collection"
-  },
+  "input": "mahoutsukai:scroll_death_collection",
   "matter": [
     {
       "type": "replication:earth",

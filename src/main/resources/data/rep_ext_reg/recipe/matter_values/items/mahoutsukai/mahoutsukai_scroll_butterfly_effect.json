@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_butterfly_effect"
-  },
+  "input": "mahoutsukai:scroll_butterfly_effect",
   "matter": [
     {
       "type": "replication:earth",

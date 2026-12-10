@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:pollen_puff"
-  },
+  "input": "the_bumblezone:pollen_puff",
   "matter": [
     {
       "type": "replication:earth",

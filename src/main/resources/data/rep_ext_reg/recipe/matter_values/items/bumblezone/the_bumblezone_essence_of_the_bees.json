@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:essence_of_the_bees"
-  },
+  "input": "the_bumblezone:essence_of_the_bees",
   "matter": [
     {
       "type": "replication:earth",

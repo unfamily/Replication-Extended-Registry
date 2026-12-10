@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:staff_emrys"
-  },
+  "input": "mahoutsukai:staff_emrys",
   "matter": [
     {
       "type": "replication:nether",

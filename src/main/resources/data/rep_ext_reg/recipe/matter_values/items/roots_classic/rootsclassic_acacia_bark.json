@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:acacia_bark"
-  },
+  "input": "rootsclassic:acacia_bark",
   "matter": [
     {
       "type": "replication:earth",

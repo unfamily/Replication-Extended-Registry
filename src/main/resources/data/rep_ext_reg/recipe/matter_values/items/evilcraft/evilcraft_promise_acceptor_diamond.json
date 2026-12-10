@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:promise_acceptor_diamond"
-  },
+  "input": "evilcraft:promise_acceptor_diamond",
   "matter": [
     {
       "type": "replication:earth",

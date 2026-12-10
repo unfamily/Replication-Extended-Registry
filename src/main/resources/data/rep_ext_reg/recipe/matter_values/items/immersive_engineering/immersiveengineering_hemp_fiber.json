@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:hemp_fiber"
-  },
+  "input": "immersiveengineering:hemp_fiber",
   "matter": [
     {
       "type": "replication:earth",

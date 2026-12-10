@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "justdirethings:unstable_portal_fluid_bucket"
-  },
+  "input": "justdirethings:unstable_portal_fluid_bucket",
   "matter": [
     {
       "type": "replication:metallic",

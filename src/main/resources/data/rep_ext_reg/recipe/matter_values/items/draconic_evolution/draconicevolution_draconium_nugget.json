@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:draconium_nugget"
-  },
+  "input": "draconicevolution:draconium_nugget",
   "matter": [
     {
       "type": "replication:earth",

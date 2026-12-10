@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "pneumaticcraft:upgrade_matrix"
-  },
+  "input": "pneumaticcraft:upgrade_matrix",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:fire_water_bucket"
-  },
+  "input": "enderio:fire_water_bucket",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:diamatine_crystal"
-  },
+  "input": "actuallyadditions:diamatine_crystal",
   "matter": [
     {
       "type": "replication:metallic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:ender_resonator"
-  },
+  "input": "enderio:ender_resonator",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:chitin_claw"
-  },
+  "input": "cataclysm:chitin_claw",
   "matter": [
     {
       "type": "replication:earth",

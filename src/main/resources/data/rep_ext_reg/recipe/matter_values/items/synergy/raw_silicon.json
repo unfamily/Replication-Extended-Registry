@@ -6,7 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": { "item": "synergy:raw_silicon" },
+  "input": "synergy:raw_silicon",
   "matter": [
     { "type": "replication:earth", "amount": 9 }
   ]

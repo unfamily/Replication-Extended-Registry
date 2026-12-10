@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "pneumaticcraft:turbine_blade"
-  },
+  "input": "pneumaticcraft:turbine_blade",
   "matter": [
     {
       "type": "replication:earth",

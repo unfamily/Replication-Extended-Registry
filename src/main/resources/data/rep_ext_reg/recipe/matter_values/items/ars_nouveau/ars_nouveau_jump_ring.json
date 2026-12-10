@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:jump_ring"
-  },
+  "input": "ars_nouveau:jump_ring",
   "matter": [
     {
       "type": "replication:earth",

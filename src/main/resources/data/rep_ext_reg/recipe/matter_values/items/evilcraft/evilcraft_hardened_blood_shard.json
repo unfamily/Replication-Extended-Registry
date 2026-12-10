@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:hardened_blood_shard"
-  },
+  "input": "evilcraft:hardened_blood_shard",
   "matter": [
     {
       "type": "replication:organic",

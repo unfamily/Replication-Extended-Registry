@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:dew_of_the_void_bucket"
-  },
+  "input": "enderio:dew_of_the_void_bucket",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:honey_crystal_shards"
-  },
+  "input": "the_bumblezone:honey_crystal_shards",
   "matter": [
     {
       "type": "replication:earth",

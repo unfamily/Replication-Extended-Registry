@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:latex_bucket"
-  },
+  "input": "industrialforegoing:latex_bucket",
   "matter": [
     {
       "type": "replication:earth",

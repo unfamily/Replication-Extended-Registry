@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:poison_bottle"
-  },
+  "input": "evilcraft:poison_bottle",
   "matter": [
     {
       "type": "replication:earth",

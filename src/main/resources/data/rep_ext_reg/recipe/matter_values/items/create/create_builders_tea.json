@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:builders_tea"
-  },
+  "input": "create:builders_tea",
   "matter": [
     {
       "type": "replication:earth",

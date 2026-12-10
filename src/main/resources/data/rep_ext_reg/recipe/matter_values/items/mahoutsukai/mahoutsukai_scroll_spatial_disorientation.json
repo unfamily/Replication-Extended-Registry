@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_spatial_disorientation"
-  },
+  "input": "mahoutsukai:scroll_spatial_disorientation",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:pellet_polonium"
-  },
+  "input": "mekanism:pellet_polonium",
   "matter": [
     {
       "type": "replication:metallic",

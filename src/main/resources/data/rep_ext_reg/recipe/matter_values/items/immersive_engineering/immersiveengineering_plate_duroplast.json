@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:plate_duroplast"
-  },
+  "input": "immersiveengineering:plate_duroplast",
   "matter": [
     {
       "type": "replication:earth",

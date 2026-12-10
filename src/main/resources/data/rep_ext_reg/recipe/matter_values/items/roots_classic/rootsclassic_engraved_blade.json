@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:engraved_blade"
-  },
+  "input": "rootsclassic:engraved_blade",
   "matter": [
     {
       "type": "replication:earth",

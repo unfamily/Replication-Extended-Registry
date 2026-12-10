@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:amulet_of_mana_boost"
-  },
+  "input": "ars_nouveau:amulet_of_mana_boost",
   "matter": [
     {
       "type": "replication:earth",

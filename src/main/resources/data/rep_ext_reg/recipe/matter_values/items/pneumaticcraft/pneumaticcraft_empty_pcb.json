@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "pneumaticcraft:empty_pcb"
-  },
+  "input": "pneumaticcraft:empty_pcb",
   "matter": [
     {
       "type": "replication:earth",

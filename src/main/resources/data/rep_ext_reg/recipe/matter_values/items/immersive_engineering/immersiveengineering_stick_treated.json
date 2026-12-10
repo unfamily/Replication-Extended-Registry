@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:stick_treated"
-  },
+  "input": "immersiveengineering:stick_treated",
   "matter": [
     {
       "type": "replication:earth",

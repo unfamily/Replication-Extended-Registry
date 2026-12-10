@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:ectoplasm"
-  },
+  "input": "iceandfire:ectoplasm",
   "matter": [
     {
       "type": "replication:organic",

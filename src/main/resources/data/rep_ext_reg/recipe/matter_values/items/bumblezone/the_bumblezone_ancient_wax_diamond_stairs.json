@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:ancient_wax_diamond_stairs"
-  },
+  "input": "the_bumblezone:ancient_wax_diamond_stairs",
   "matter": [
     {
       "type": "replication:earth",

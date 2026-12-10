@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:lingering_flask_cannon"
-  },
+  "input": "ars_nouveau:lingering_flask_cannon",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:coral_chunk"
-  },
+  "input": "cataclysm:coral_chunk",
   "matter": [
     {
       "type": "replication:earth",

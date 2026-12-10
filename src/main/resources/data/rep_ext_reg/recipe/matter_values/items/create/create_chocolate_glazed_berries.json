@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:chocolate_glazed_berries"
-  },
+  "input": "create:chocolate_glazed_berries",
   "matter": [
     {
       "type": "replication:earth",

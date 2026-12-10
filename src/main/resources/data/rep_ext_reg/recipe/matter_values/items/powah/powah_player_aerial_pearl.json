@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "powah:player_aerial_pearl"
-  },
+  "input": "powah:player_aerial_pearl",
   "matter": [
     {
       "type": "replication:organic",

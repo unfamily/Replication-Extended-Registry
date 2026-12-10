@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:sourceberry_bush"
-  },
+  "input": "ars_nouveau:sourceberry_bush",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:kineticator_repelling"
-  },
+  "input": "evilcraft:kineticator_repelling",
   "matter": [
     {
       "type": "replication:earth",

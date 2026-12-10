@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:wireless_tool"
-  },
+  "input": "extendedae:wireless_tool",
   "matter": [
     {
       "type": "replication:earth",

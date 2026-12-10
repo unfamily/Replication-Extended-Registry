@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rubber"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:rubber" },
+  "input": "#c:rubber",
   "matter": [
     { "type": "replication:organic", "amount": 3 }
   ]

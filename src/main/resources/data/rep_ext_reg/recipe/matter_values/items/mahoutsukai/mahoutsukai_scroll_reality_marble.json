@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_reality_marble"
-  },
+  "input": "mahoutsukai:scroll_reality_marble",
   "matter": [
     {
       "type": "replication:earth",

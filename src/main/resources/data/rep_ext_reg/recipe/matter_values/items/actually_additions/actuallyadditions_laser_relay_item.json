@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:laser_relay_item"
-  },
+  "input": "actuallyadditions:laser_relay_item",
   "matter": [
     {
       "type": "replication:earth",

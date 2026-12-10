@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:environmental_accumulator"
-  },
+  "input": "evilcraft:environmental_accumulator",
   "matter": [
     {
       "type": "replication:earth",

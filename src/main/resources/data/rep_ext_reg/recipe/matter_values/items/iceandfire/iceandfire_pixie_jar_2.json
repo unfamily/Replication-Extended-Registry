@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:pixie_jar_2"
-  },
+  "input": "iceandfire:pixie_jar_2",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:enriched_diamond"
-  },
+  "input": "mekanism:enriched_diamond",
   "matter": [
     {
       "type": "replication:metallic",

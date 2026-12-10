@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:robot_wolf"
-  },
+  "input": "immersiveengineering:robot_wolf",
   "matter": [
     {
       "type": "replication:earth",

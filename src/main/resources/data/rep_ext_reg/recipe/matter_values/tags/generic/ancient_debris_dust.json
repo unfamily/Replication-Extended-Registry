@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:dusts/ancient_debris"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:dusts/ancient_debris" },
+  "input": "#c:dusts/ancient_debris",
   "matter": [
     { "type": "replication:nether", "amount": 9 },
     { "type": "replication:precious", "amount": 9}

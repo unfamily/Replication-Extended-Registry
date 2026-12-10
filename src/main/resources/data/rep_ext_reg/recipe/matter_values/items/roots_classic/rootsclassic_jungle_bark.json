@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:jungle_bark"
-  },
+  "input": "rootsclassic:jungle_bark",
   "matter": [
     {
       "type": "replication:earth",

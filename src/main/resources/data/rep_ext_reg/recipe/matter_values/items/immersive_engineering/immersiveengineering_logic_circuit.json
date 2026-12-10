@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:logic_circuit"
-  },
+  "input": "immersiveengineering:logic_circuit",
   "matter": [
     {
       "type": "replication:earth",

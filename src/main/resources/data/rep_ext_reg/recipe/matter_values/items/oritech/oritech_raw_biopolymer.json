@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:raw_biopolymer"
-  },
+  "input": "oritech:raw_biopolymer",
   "matter": [
     {
       "type": "replication:earth",

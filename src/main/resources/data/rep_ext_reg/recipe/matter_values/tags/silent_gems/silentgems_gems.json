@@ -1,8 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:gems"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": {
-    "tag": "c:gems"
-  },
+  "input": "#c:gems",
   "matter": [
     {
       "type": "replication:metallic",

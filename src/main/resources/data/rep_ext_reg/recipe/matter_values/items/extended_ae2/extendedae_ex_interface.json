@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:ex_interface"
-  },
+  "input": "extendedae:ex_interface",
   "matter": [
     {
       "type": "replication:earth",

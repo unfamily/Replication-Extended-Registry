@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:spell_turret"
-  },
+  "input": "ars_nouveau:spell_turret",
   "matter": [
     {
       "type": "replication:earth",

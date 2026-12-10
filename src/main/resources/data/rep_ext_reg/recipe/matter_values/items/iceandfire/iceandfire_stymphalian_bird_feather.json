@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:stymphalian_bird_feather"
-  },
+  "input": "iceandfire:stymphalian_bird_feather",
   "matter": [
     {
       "type": "replication:organic",

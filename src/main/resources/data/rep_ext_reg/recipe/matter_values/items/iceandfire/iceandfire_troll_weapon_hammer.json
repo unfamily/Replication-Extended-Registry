@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:troll_weapon_hammer"
-  },
+  "input": "iceandfire:troll_weapon_hammer",
   "matter": [
     {
       "type": "replication:earth",

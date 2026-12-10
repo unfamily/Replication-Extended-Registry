@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:cobbled_gloomslate"
-  },
+  "input": "deeperdarker:cobbled_gloomslate",
   "matter": [
     {
       "type": "replication:organic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:lava_power_cell"
-  },
+  "input": "cataclysm:lava_power_cell",
   "matter": [
     {
       "type": "replication:earth",

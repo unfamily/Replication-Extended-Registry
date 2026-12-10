@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create_enchantment_industry:super_experience_nugget"
-  },
+  "input": "create_enchantment_industry:super_experience_nugget",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:bucket_blood"
-  },
+  "input": "evilcraft:bucket_blood",
   "matter": [
     {
       "type": "replication:earth",

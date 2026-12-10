@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:worm"
-  },
+  "input": "actuallyadditions:worm",
   "matter": [
     {
       "type": "replication:earth",

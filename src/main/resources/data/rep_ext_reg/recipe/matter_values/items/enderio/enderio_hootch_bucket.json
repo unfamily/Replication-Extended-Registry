@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:hootch_bucket"
-  },
+  "input": "enderio:hootch_bucket",
   "matter": [
     {
       "type": "replication:earth",

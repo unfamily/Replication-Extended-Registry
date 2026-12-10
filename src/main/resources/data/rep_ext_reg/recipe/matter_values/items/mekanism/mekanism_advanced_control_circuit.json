@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:advanced_control_circuit"
-  },
+  "input": "mekanism:advanced_control_circuit",
   "matter": [
     {
       "type": "replication:metallic",

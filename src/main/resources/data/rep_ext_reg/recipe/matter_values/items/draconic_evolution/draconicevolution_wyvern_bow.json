@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:wyvern_bow"
-  },
+  "input": "draconicevolution:wyvern_bow",
   "matter": [
     {
       "type": "replication:earth",

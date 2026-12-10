@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:ethetic_white_block"
-  },
+  "input": "actuallyadditions:ethetic_white_block",
   "matter": [
     {
       "type": "replication:nether",

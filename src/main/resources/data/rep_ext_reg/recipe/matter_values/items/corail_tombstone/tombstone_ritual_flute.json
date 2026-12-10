@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "tombstone:ritual_flute"
-  },
+  "input": "tombstone:ritual_flute",
   "matter": [
     {
       "type": "replication:earth",

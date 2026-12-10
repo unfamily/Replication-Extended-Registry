@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:railway_casing"
-  },
+  "input": "create:railway_casing",
   "matter": [
     {
       "type": "replication:earth",

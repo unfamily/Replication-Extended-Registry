@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "reliquary:squid_beak"
-  },
+  "input": "reliquary:squid_beak",
   "matter": [
     {
       "type": "replication:organic",

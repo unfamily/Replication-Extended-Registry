@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:siren_tear"
-  },
+  "input": "iceandfire:siren_tear",
   "matter": [
     {
       "type": "replication:organic",

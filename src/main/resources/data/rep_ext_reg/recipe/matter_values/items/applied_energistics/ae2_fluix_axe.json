@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ae2:fluix_axe"
-  },
+  "input": "ae2:fluix_axe",
   "matter": [
     {
       "type": "replication:earth",

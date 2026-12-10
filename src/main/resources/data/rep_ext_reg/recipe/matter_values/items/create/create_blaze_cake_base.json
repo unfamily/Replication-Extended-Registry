@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:blaze_cake_base"
-  },
+  "input": "create:blaze_cake_base",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "supplementaries:ash"
-  },
+  "input": "supplementaries:ash",
   "matter": [
     {
       "type": "replication:earth",

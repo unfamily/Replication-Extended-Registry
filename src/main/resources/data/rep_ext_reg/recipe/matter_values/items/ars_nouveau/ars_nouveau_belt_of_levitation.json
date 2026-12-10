@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:belt_of_levitation"
-  },
+  "input": "ars_nouveau:belt_of_levitation",
   "matter": [
     {
       "type": "replication:earth",

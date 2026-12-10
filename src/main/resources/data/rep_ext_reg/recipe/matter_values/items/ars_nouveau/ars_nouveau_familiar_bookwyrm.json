@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:familiar_bookwyrm"
-  },
+  "input": "ars_nouveau:familiar_bookwyrm",
   "matter": [
     {
       "type": "replication:earth",

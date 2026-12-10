@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:blaze_burner"
-  },
+  "input": "create:blaze_burner",
   "matter": [
     {
       "type": "replication:nether",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:thread_wild_magic"
-  },
+  "input": "ars_nouveau:thread_wild_magic",
   "matter": [
     {
       "type": "replication:earth",

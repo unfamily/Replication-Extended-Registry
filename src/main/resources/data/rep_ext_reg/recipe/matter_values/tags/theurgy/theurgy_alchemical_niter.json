@@ -1,12 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
-      "modid": "theurgy"
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "theurgy:alchemical_niters"
+      }
     }
   ],
-  "type": "replication:matter_value",
-  "input": { "tag": "theurgy:alchemical_niters" },
+    "type": "replication:matter_value",
+  "input": "#theurgy:alchemical_niters",
   "matter": [
     { "type": "replication:earth", "amount": 140 },
     { "type": "replication:organic", "amount": 80 },

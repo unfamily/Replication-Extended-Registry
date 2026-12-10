@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:nutrient_distillation_bucket"
-  },
+  "input": "enderio:nutrient_distillation_bucket",
   "matter": [
     {
       "type": "replication:earth",

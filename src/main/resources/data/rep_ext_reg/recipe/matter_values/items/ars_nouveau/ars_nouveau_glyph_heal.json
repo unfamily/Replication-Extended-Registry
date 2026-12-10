@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:glyph_heal"
-  },
+  "input": "ars_nouveau:glyph_heal",
   "matter": [
     {
       "type": "replication:earth",

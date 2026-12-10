@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "pneumaticcraft:capacitor"
-  },
+  "input": "pneumaticcraft:capacitor",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:organic_green_dye"
-  },
+  "input": "enderio:organic_green_dye",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "tombstone:lost_tablet"
-  },
+  "input": "tombstone:lost_tablet",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:guardian_diode"
-  },
+  "input": "enderio:guardian_diode",
   "matter": [
     {
       "type": "replication:earth",

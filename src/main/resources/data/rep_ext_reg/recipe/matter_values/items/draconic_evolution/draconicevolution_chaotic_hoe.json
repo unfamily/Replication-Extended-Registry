@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:chaotic_hoe"
-  },
+  "input": "draconicevolution:chaotic_hoe",
   "matter": [
     {
       "type": "replication:earth",

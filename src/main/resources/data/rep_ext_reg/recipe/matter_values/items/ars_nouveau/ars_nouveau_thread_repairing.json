@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:thread_repairing"
-  },
+  "input": "ars_nouveau:thread_repairing",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:werewolf_fur"
-  },
+  "input": "evilcraft:werewolf_fur",
   "matter": [
     {
       "type": "replication:earth",

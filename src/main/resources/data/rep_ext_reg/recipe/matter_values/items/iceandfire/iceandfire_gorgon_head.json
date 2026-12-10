@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:gorgon_head"
-  },
+  "input": "iceandfire:gorgon_head",
   "matter": [
     {
       "type": "replication:organic",

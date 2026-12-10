@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:bumble_bee_chestplate_trans_2"
-  },
+  "input": "the_bumblezone:bumble_bee_chestplate_trans_2",
   "matter": [
     {
       "type": "replication:earth",

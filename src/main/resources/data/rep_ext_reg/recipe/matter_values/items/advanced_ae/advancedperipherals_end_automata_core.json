@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "advancedperipherals:end_automata_core"
-  },
+  "input": "advancedperipherals:end_automata_core",
   "matter": [
     {
       "type": "replication:earth",

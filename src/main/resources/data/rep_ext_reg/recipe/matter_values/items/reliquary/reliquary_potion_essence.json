@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "reliquary:potion_essence"
-  },
+  "input": "reliquary:potion_essence",
   "matter": [
     {
       "type": "replication:earth",

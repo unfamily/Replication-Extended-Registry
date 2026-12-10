@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:ex_charger"
-  },
+  "input": "extendedae:ex_charger",
   "matter": [
     {
       "type": "replication:earth",

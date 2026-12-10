@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_boundary_tangible"
-  },
+  "input": "mahoutsukai:scroll_boundary_tangible",
   "matter": [
     {
       "type": "replication:earth",

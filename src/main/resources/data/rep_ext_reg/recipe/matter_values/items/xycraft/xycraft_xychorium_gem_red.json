@@ -6,7 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": { "item": "xycraft_world:xychorium_gem_red" },
+  "input": "xycraft_world:xychorium_gem_red",
   "matter": [
     { "type": "replication:earth", "amount": 1 },
     { "type": "replication:nether", "amount": 2 },

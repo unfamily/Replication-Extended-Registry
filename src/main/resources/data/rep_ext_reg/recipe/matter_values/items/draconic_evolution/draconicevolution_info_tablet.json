@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:info_tablet"
-  },
+  "input": "draconicevolution:info_tablet",
   "matter": [
     {
       "type": "replication:earth",

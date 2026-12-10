@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "createaddition:iron_wire"
-  },
+  "input": "createaddition:iron_wire",
   "matter": [
     {
       "type": "replication:earth",

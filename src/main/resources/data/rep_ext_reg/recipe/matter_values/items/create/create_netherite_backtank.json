@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:netherite_backtank"
-  },
+  "input": "create:netherite_backtank",
   "matter": [
     {
       "type": "replication:earth",

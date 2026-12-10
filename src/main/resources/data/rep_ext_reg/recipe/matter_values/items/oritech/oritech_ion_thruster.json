@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:ion_thruster"
-  },
+  "input": "oritech:ion_thruster",
   "matter": [
     {
       "type": "replication:earth",

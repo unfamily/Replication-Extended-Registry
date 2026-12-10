@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:luminescent_wax_corner_yellow"
-  },
+  "input": "the_bumblezone:luminescent_wax_corner_yellow",
   "matter": [
     {
       "type": "replication:earth",

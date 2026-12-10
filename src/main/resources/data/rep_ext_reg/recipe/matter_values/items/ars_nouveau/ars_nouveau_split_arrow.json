@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:split_arrow"
-  },
+  "input": "ars_nouveau:split_arrow",
   "matter": [
     {
       "type": "replication:earth",

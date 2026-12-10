@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:starbuncle_charm"
-  },
+  "input": "ars_nouveau:starbuncle_charm",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoingsouls:soul_network_pipe"
-  },
+  "input": "industrialforegoingsouls:soul_network_pipe",
   "matter": [
     {
       "type": "replication:metallic",

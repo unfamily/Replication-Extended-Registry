@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:blank_thread"
-  },
+  "input": "ars_nouveau:blank_thread",
   "matter": [
     {
       "type": "replication:earth",

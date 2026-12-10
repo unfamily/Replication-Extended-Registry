@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:bee_stinger"
-  },
+  "input": "the_bumblezone:bee_stinger",
   "matter": [
     {
       "type": "replication:earth",

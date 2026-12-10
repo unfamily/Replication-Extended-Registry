@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:smart_annihilation_plane"
-  },
+  "input": "extendedae:smart_annihilation_plane",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:belt_of_unstable_gifts"
-  },
+  "input": "ars_nouveau:belt_of_unstable_gifts",
   "matter": [
     {
       "type": "replication:earth",

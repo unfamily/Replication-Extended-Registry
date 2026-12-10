@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:enchanters_gauntlet"
-  },
+  "input": "ars_nouveau:enchanters_gauntlet",
   "matter": [
     {
       "type": "replication:earth",

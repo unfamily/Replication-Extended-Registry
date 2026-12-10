@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:sludge_bucket"
-  },
+  "input": "industrialforegoing:sludge_bucket",
   "matter": [
     {
       "type": "replication:earth",

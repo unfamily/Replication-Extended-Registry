@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:entro_cluster_small"
-  },
+  "input": "extendedae:entro_cluster_small",
   "matter": [
     {
       "type": "replication:earth",

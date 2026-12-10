@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:potion_flask"
-  },
+  "input": "ars_nouveau:potion_flask",
   "matter": [
     {
       "type": "replication:earth",

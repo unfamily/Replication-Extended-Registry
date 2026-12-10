@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:awakened_draconium_nugget"
-  },
+  "input": "draconicevolution:awakened_draconium_nugget",
   "matter": [
     {
       "type": "replication:earth",

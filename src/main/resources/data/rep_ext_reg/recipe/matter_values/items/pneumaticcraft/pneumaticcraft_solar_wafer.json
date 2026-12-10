@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "pneumaticcraft:solar_wafer"
-  },
+  "input": "pneumaticcraft:solar_wafer",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:crystallized_canola_seed"
-  },
+  "input": "actuallyadditions:crystallized_canola_seed",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:soul_powder"
-  },
+  "input": "enderio:soul_powder",
   "matter": [
     {
       "type": "replication:earth",

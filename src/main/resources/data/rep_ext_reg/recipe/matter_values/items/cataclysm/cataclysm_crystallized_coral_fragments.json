@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:crystallized_coral_fragments"
-  },
+  "input": "cataclysm:crystallized_coral_fragments",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:corrupted_tear"
-  },
+  "input": "evilcraft:corrupted_tear",
   "matter": [
     {
       "type": "replication:earth",

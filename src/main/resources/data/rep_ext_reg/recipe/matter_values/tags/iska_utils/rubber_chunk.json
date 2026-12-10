@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rubber_chunk"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:rubber_chunk" },
+  "input": "#c:rubber_chunk",
   "matter": [
     { "type": "replication:organic", "amount": 9 }
   ]

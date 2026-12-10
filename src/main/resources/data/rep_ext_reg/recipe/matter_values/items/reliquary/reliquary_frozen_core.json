@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "reliquary:frozen_core"
-  },
+  "input": "reliquary:frozen_core",
   "matter": [
     {
       "type": "replication:organic",

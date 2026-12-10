@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:flesh_humanoid"
-  },
+  "input": "evilcraft:flesh_humanoid",
   "matter": [
     {
       "type": "replication:earth",

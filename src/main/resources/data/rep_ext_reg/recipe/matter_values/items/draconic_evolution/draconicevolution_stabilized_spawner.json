@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:stabilized_spawner"
-  },
+  "input": "draconicevolution:stabilized_spawner",
   "matter": [
     {
       "type": "replication:earth",

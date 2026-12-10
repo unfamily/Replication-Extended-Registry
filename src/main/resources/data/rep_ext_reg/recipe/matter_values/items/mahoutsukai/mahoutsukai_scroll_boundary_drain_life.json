@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_boundary_drain_life"
-  },
+  "input": "mahoutsukai:scroll_boundary_drain_life",
   "matter": [
     {
       "type": "replication:earth",

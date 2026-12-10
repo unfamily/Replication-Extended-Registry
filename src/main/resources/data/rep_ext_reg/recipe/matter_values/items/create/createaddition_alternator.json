@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "createaddition:alternator"
-  },
+  "input": "createaddition:alternator",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_presence_concealment"
-  },
+  "input": "mahoutsukai:scroll_presence_concealment",
   "matter": [
     {
       "type": "replication:earth",

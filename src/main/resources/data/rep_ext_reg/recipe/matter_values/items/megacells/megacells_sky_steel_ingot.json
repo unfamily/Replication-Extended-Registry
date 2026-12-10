@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "megacells:sky_steel_ingot"
-  },
+  "input": "megacells:sky_steel_ingot",
   "matter": [
     {
       "type": "replication:earth",

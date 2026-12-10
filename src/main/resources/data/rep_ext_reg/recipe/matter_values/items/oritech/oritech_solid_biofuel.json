@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:solid_biofuel"
-  },
+  "input": "oritech:solid_biofuel",
   "matter": [
     {
       "type": "replication:metallic",

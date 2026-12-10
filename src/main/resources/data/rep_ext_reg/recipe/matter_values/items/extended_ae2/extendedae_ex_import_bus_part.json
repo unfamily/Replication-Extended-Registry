@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:ex_import_bus_part"
-  },
+  "input": "extendedae:ex_import_bus_part",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:invigorating_pendant"
-  },
+  "input": "evilcraft:invigorating_pendant",
   "matter": [
     {
       "type": "replication:earth",

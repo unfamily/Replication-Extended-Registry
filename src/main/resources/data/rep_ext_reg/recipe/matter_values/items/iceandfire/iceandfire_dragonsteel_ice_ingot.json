@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:dragonsteel_ice_ingot"
-  },
+  "input": "iceandfire:dragonsteel_ice_ingot",
   "matter": [
     {
       "type": "replication:organic",

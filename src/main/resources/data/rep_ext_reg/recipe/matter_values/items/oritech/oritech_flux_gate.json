@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:flux_gate"
-  },
+  "input": "oritech:flux_gate",
   "matter": [
     {
       "type": "replication:earth",

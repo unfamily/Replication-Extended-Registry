@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "tombstone:seeker_rod"
-  },
+  "input": "tombstone:seeker_rod",
   "matter": [
     {
       "type": "replication:earth",

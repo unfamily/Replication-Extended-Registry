@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:flesh_rejuvenated"
-  },
+  "input": "evilcraft:flesh_rejuvenated",
   "matter": [
     {
       "type": "replication:earth",

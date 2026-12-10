@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "pneumaticcraft:empty_spawner"
-  },
+  "input": "pneumaticcraft:empty_spawner",
   "matter": [
     {
       "type": "replication:metallic",

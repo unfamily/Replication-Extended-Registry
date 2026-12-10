@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:haunted_bell"
-  },
+  "input": "create:haunted_bell",
   "matter": [
     {
       "type": "replication:living",

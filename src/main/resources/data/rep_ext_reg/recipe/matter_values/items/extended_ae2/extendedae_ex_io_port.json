@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:ex_io_port"
-  },
+  "input": "extendedae:ex_io_port",
   "matter": [
     {
       "type": "replication:earth",

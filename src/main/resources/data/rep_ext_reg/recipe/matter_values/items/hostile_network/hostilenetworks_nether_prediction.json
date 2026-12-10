@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "hostilenetworks:nether_prediction"
-  },
+  "input": "hostilenetworks:nether_prediction",
   "matter": [
     {
       "type": "replication:earth",

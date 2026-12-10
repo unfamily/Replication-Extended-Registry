@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:broken_spawner"
-  },
+  "input": "enderio:broken_spawner",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,7 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": { "item": "productivebees:spawn_egg_yellow_black_carpenter_bee" },
+  "input": "productivebees:spawn_egg_yellow_black_carpenter_bee",
   "matter": [
     { "type": "replication:earth", "amount": 1 },
     { "type": "replication:organic", "amount": 8 },

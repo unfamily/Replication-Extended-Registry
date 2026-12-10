@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "pneumaticcraft:drill_bit_diamond"
-  },
+  "input": "pneumaticcraft:drill_bit_diamond",
   "matter": [
     {
       "type": "replication:precious",

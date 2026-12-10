@@ -1,14 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
-      "modid": "the_bumblezone"
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "the_bumblezone:carvable_wax"
+      }
     }
   ],
-  "type": "replication:matter_value",
-  "input": {
-    "tag": "the_bumblezone:carvable_wax"
-  },
+    "type": "replication:matter_value",
+  "input": "#the_bumblezone:carvable_wax",
   "matter": [
     {
       "type": "replication:earth",

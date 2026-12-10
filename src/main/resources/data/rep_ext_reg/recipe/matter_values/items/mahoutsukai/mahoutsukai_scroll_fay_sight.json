@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_fay_sight"
-  },
+  "input": "mahoutsukai:scroll_fay_sight",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:speed_addon_tier_2"
-  },
+  "input": "industrialforegoing:speed_addon_tier_2",
   "matter": [
     {
       "type": "replication:metallic",

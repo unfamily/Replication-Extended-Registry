@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:pink_slime"
-  },
+  "input": "industrialforegoing:pink_slime",
   "matter": [
     {
       "type": "replication:earth",

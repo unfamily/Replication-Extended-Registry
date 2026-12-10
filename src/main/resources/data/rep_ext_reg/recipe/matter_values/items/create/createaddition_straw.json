@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "createaddition:straw"
-  },
+  "input": "createaddition:straw",
   "matter": [
     {
       "type": "replication:earth",

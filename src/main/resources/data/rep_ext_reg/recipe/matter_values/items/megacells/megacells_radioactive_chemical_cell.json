@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "megacells:radioactive_chemical_cell"
-  },
+  "input": "megacells:radioactive_chemical_cell",
   "matter": [
     {
       "type": "replication:earth",

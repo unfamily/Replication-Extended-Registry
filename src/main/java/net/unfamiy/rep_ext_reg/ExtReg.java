@@ -12,6 +12,7 @@ import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
+import net.unfamiy.rep_ext_reg.data.MatterValueRecipeGuard;
 import net.unfamiy.rep_ext_reg.data.RegisterScriptLoader;
 
 @Mod(ExtReg.MODID)
@@ -25,6 +26,7 @@ public class ExtReg {
         modEventBus.addListener(this::commonSetup);
         NeoForge.EVENT_BUS.register(this);
         RegisterScriptLoader.registerEvents(NeoForge.EVENT_BUS);
+        MatterValueRecipeGuard.register(NeoForge.EVENT_BUS);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {

@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:dusts/lead"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:dusts/lead" },
+  "input": "#c:dusts/lead",
   "matter": [
     { "type": "replication:metallic", "amount": 9 }
   ]

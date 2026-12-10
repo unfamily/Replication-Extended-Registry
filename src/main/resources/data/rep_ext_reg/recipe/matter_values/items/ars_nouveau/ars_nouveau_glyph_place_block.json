@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:glyph_place_block"
-  },
+  "input": "ars_nouveau:glyph_place_block",
   "matter": [
     {
       "type": "replication:earth",

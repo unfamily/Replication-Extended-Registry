@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoingsouls:soul_laser_base"
-  },
+  "input": "industrialforegoingsouls:soul_laser_base",
   "matter": [
     {
       "type": "replication:metallic",

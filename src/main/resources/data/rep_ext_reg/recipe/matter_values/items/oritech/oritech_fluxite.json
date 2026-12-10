@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:fluxite"
-  },
+  "input": "oritech:fluxite",
   "matter": [
     {
       "type": "replication:earth",

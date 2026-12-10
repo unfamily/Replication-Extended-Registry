@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:chaotic_shovel"
-  },
+  "input": "draconicevolution:chaotic_shovel",
   "matter": [
     {
       "type": "replication:earth",

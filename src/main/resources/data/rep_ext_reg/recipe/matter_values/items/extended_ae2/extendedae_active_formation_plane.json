@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:active_formation_plane"
-  },
+  "input": "extendedae:active_formation_plane",
   "matter": [
     {
       "type": "replication:earth",

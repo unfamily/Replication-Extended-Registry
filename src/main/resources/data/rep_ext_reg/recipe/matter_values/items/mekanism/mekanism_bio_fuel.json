@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:bio_fuel"
-  },
+  "input": "mekanism:bio_fuel",
   "matter": [
     {
       "type": "replication:earth",

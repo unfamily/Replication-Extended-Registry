@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:superconductor"
-  },
+  "input": "oritech:superconductor",
   "matter": [
     {
       "type": "replication:ender",

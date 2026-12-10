@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:plant_matter_brown"
-  },
+  "input": "enderio:plant_matter_brown",
   "matter": [
     {
       "type": "replication:earth",

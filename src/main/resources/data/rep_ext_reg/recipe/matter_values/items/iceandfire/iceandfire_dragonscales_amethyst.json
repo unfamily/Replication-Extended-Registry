@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:dragonscales_amethyst"
-  },
+  "input": "iceandfire:dragonscales_amethyst",
   "matter": [
     {
       "type": "replication:earth",

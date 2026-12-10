@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "reliquary:withered_rib"
-  },
+  "input": "reliquary:withered_rib",
   "matter": [
     {
       "type": "replication:organic",

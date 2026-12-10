@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:dusts/amethyst"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:dusts/amethyst" },
+  "input": "#c:dusts/amethyst",
   "matter": [
     { "type": "replication:earth", "amount": 1 },
     { "type": "replication:precious", "amount": 4 }

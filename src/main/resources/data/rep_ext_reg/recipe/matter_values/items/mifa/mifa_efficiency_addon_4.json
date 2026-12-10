@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mifa:efficiency_addon_4"
-  },
+  "input": "mifa:efficiency_addon_4",
   "matter": [
     {
       "type": "replication:metallic",

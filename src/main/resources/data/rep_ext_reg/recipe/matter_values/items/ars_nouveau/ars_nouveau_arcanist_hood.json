@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:arcanist_hood"
-  },
+  "input": "ars_nouveau:arcanist_hood",
   "matter": [
     {
       "type": "replication:earth",

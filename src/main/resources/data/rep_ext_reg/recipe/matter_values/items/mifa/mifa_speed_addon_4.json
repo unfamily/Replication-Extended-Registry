@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mifa:speed_addon_4"
-  },
+  "input": "mifa:speed_addon_4",
   "matter": [
     {
       "type": "replication:metallic",

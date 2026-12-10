@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:substrate"
-  },
+  "input": "mekanism:substrate",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:spell_crossbow"
-  },
+  "input": "ars_nouveau:spell_crossbow",
   "matter": [
     {
       "type": "replication:earth",

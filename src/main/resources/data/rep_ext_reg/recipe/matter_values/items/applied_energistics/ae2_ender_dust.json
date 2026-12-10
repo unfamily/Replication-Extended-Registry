@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ae2:ender_dust"
-  },
+  "input": "ae2:ender_dust",
   "matter": [
     {
       "type": "replication:ender",

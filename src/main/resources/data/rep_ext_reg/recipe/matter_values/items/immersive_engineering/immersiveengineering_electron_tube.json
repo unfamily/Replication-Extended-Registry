@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:electron_tube"
-  },
+  "input": "immersiveengineering:electron_tube",
   "matter": [
     {
       "type": "replication:earth",

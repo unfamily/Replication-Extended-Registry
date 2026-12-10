@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:storage_lectern"
-  },
+  "input": "ars_nouveau:storage_lectern",
   "matter": [
     {
       "type": "replication:earth",

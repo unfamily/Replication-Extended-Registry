@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:skeletal_contractor"
-  },
+  "input": "enderio:skeletal_contractor",
   "matter": [
     {
       "type": "replication:earth",

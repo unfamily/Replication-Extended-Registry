@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "createaddition:copper_wire"
-  },
+  "input": "createaddition:copper_wire",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_black_flame"
-  },
+  "input": "mahoutsukai:scroll_black_flame",
   "matter": [
     {
       "type": "replication:earth",

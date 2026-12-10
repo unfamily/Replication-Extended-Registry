@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:starby_gift"
-  },
+  "input": "ars_nouveau:starby_gift",
   "matter": [
     {
       "type": "replication:earth",

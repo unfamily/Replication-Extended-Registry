@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "powah:charged_snowball"
-  },
+  "input": "powah:charged_snowball",
   "matter": [
     {
       "type": "replication:earth",

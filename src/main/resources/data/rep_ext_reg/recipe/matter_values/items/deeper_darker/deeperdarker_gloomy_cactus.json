@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:gloomy_cactus"
-  },
+  "input": "deeperdarker:gloomy_cactus",
   "matter": [
     {
       "type": "replication:organic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "reliquary:witch_hat"
-  },
+  "input": "reliquary:witch_hat",
   "matter": [
     {
       "type": "replication:organic",

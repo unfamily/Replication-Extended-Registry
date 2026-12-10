@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:mold_wire"
-  },
+  "input": "immersiveengineering:mold_wire",
   "matter": [
     {
       "type": "replication:metallic",

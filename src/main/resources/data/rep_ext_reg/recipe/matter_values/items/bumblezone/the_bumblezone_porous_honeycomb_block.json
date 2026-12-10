@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:porous_honeycomb_block"
-  },
+  "input": "the_bumblezone:porous_honeycomb_block",
   "matter": [
     {
       "type": "replication:earth",

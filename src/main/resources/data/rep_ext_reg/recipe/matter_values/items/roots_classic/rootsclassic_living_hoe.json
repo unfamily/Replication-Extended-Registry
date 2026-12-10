@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:living_hoe"
-  },
+  "input": "rootsclassic:living_hoe",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:cockatrice_eye"
-  },
+  "input": "iceandfire:cockatrice_eye",
   "matter": [
     {
       "type": "replication:organic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:potion_flask_extend_time"
-  },
+  "input": "ars_nouveau:potion_flask_extend_time",
   "matter": [
     {
       "type": "replication:earth",

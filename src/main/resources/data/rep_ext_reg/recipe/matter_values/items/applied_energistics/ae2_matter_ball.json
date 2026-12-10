@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ae2:matter_ball"
-  },
+  "input": "ae2:matter_ball",
   "matter": [
     {
       "type": "replication:living",

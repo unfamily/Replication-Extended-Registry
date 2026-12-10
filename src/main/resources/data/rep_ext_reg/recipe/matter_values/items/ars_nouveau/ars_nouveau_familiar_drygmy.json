@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:familiar_drygmy"
-  },
+  "input": "ars_nouveau:familiar_drygmy",
   "matter": [
     {
       "type": "replication:earth",

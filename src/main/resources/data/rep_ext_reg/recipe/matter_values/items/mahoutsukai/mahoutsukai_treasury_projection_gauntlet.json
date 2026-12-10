@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:treasury_projection_gauntlet"
-  },
+  "input": "mahoutsukai:treasury_projection_gauntlet",
   "matter": [
     {
       "type": "replication:nether",

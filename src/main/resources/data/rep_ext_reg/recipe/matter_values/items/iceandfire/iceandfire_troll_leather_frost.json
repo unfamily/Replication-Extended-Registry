@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:troll_leather_frost"
-  },
+  "input": "iceandfire:troll_leather_frost",
   "matter": [
     {
       "type": "replication:earth",

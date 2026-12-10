@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:dragons_eye"
-  },
+  "input": "rootsclassic:dragons_eye",
   "matter": [
     {
       "type": "replication:earth",

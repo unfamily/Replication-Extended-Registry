@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_mystic_eyes"
-  },
+  "input": "mahoutsukai:scroll_mystic_eyes",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:herbicide_bucket"
-  },
+  "input": "immersiveengineering:herbicide_bucket",
   "matter": [
     {
       "type": "replication:earth",

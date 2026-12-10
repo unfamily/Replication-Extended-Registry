@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:polished_rose_quartz"
-  },
+  "input": "create:polished_rose_quartz",
   "matter": [
     {
       "type": "replication:earth",

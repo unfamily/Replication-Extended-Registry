@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:koboleton_bone"
-  },
+  "input": "cataclysm:koboleton_bone",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:seed"
-  },
+  "input": "immersiveengineering:seed",
   "matter": [
     {
       "type": "replication:earth",

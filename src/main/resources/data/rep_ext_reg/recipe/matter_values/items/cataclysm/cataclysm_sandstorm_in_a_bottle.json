@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:sandstorm_in_a_bottle"
-  },
+  "input": "cataclysm:sandstorm_in_a_bottle",
   "matter": [
     {
       "type": "replication:earth",

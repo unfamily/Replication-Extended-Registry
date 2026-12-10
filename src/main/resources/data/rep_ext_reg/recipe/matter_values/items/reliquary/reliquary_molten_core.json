@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "reliquary:molten_core"
-  },
+  "input": "reliquary:molten_core",
   "matter": [
     {
       "type": "replication:organic",

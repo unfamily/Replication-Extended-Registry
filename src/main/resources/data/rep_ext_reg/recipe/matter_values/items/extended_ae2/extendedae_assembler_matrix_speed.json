@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:assembler_matrix_speed"
-  },
+  "input": "extendedae:assembler_matrix_speed",
   "matter": [
     {
       "type": "replication:earth",

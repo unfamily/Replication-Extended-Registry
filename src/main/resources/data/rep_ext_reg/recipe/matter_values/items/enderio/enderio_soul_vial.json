@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:soul_vial"
-  },
+  "input": "enderio:soul_vial",
   "matter": [
     {
       "type": "replication:earth",

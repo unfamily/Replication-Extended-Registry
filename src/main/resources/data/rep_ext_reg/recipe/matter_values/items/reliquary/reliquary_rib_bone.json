@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "reliquary:rib_bone"
-  },
+  "input": "reliquary:rib_bone",
   "matter": [
     {
       "type": "replication:organic",

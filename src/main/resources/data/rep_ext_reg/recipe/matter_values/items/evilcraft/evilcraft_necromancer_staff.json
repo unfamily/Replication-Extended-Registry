@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:necromancer_staff"
-  },
+  "input": "evilcraft:necromancer_staff",
   "matter": [
     {
       "type": "replication:earth",

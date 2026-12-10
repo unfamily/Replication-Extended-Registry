@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:elderberry"
-  },
+  "input": "rootsclassic:elderberry",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:basic_control_circuit"
-  },
+  "input": "mekanism:basic_control_circuit",
   "matter": [
     {
       "type": "replication:earth",

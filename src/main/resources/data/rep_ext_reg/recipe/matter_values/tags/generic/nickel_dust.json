@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:dusts/nickel"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:dusts/nickel" },
+  "input": "#c:dusts/nickel",
   "matter": [
     { "type": "replication:metallic", "amount": 9 }
   ]

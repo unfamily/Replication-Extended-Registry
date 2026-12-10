@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:oversize_interface"
-  },
+  "input": "extendedae:oversize_interface",
   "matter": [
     {
       "type": "replication:earth",

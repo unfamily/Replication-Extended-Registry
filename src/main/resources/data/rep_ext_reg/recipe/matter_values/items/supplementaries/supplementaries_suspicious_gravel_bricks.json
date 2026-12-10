@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "supplementaries:suspicious_gravel_bricks"
-  },
+  "input": "supplementaries:suspicious_gravel_bricks",
   "matter": [
     {
       "type": "replication:earth",

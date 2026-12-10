@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:thread_slow_power"
-  },
+  "input": "ars_nouveau:thread_slow_power",
   "matter": [
     {
       "type": "replication:earth",

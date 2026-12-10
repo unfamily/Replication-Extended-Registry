@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:advanced_dislocator"
-  },
+  "input": "draconicevolution:advanced_dislocator",
   "matter": [
     {
       "type": "replication:earth",

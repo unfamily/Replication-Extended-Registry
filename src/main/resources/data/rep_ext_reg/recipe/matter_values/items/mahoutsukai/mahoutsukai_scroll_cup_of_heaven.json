@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_cup_of_heaven"
-  },
+  "input": "mahoutsukai:scroll_cup_of_heaven",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create_hypertube:tube_scanner_attachment"
-  },
+  "input": "create_hypertube:tube_scanner_attachment",
   "matter": [
     {
       "type": "replication:earth",

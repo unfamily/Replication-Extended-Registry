@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:lens_of_certain_death"
-  },
+  "input": "actuallyadditions:lens_of_certain_death",
   "matter": [
     {
       "type": "replication:earth",

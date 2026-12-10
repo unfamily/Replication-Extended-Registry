@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ae2:medium_quartz_bud"
-  },
+  "input": "ae2:medium_quartz_bud",
   "matter": [
     {
       "type": "replication:living",

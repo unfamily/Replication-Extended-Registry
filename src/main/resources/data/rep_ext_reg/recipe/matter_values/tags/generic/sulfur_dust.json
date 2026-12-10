@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:dusts/sulfur"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:dusts/sulfur" },
+  "input": "#c:dusts/sulfur",
   "matter": [
     { "type": "replication:nether", "amount": 9 }
   ]

@@ -6,7 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": { "item": "synergy:sap" },
+  "input": "synergy:sap",
   "matter": [
     { "type": "replication:organic", "amount": 3 }
   ]

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:restonia_crystal"
-  },
+  "input": "actuallyadditions:restonia_crystal",
   "matter": [
     {
       "type": "replication:metallic",

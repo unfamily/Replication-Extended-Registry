@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:dragonscales_sapphire"
-  },
+  "input": "iceandfire:dragonscales_sapphire",
   "matter": [
     {
       "type": "replication:earth",

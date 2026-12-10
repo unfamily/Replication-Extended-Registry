@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:light_gray_laser_lens"
-  },
+  "input": "industrialforegoing:light_gray_laser_lens",
   "matter": [
     {
       "type": "replication:organic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "hostilenetworks:overworld_prediction"
-  },
+  "input": "hostilenetworks:overworld_prediction",
   "matter": [
     {
       "type": "replication:earth",

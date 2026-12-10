@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:prometheum_ingot"
-  },
+  "input": "oritech:prometheum_ingot",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:treated_wood_horizontal"
-  },
+  "input": "immersiveengineering:treated_wood_horizontal",
   "matter": [
     {
       "type": "replication:earth",

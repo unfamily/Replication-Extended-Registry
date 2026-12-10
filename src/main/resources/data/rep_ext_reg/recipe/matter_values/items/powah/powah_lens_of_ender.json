@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "powah:lens_of_ender"
-  },
+  "input": "powah:lens_of_ender",
   "matter": [
     {
       "type": "replication:organic",

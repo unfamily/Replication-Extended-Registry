@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "minecraft:decorated_pot_sherds"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "minecraft:decorated_pot_sherds" },
+  "input": "#minecraft:decorated_pot_sherds",
   "matter": [
     { "type": "replication:earth", "amount": 6 }
   ]

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:amphithere_skull"
-  },
+  "input": "iceandfire:amphithere_skull",
   "matter": [
     {
       "type": "replication:organic",

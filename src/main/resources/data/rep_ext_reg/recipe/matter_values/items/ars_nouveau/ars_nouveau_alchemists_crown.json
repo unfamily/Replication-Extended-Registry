@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:alchemists_crown"
-  },
+  "input": "ars_nouveau:alchemists_crown",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "advanced_ae:quantum_processor_press"
-  },
+  "input": "advanced_ae:quantum_processor_press",
   "matter": [
     {
       "type": "replication:earth",

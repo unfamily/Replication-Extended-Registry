@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:spatial_disorientation_staff"
-  },
+  "input": "mahoutsukai:spatial_disorientation_staff",
   "matter": [
     {
       "type": "replication:nether",

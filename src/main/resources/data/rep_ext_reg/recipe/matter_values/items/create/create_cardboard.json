@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:cardboard"
-  },
+  "input": "create:cardboard",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:morgan"
-  },
+  "input": "mahoutsukai:morgan",
   "matter": [
     {
       "type": "replication:nether",

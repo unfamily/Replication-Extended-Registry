@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:amplify_arrow"
-  },
+  "input": "ars_nouveau:amplify_arrow",
   "matter": [
     {
       "type": "replication:earth",

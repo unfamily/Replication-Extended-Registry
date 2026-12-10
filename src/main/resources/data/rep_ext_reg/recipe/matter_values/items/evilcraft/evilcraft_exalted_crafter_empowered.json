@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:exalted_crafter_empowered"
-  },
+  "input": "evilcraft:exalted_crafter_empowered",
   "matter": [
     {
       "type": "replication:earth",

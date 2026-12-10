@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "hostilenetworks:fab_directive"
-  },
+  "input": "hostilenetworks:fab_directive",
   "matter": [
     {
       "type": "replication:earth",

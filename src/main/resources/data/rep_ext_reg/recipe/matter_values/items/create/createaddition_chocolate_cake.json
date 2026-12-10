@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "createaddition:chocolate_cake"
-  },
+  "input": "createaddition:chocolate_cake",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "sophisticatedbackpacks:netherite_backpack"
-  },
+  "input": "sophisticatedbackpacks:netherite_backpack",
   "matter": [
     {
       "type": "replication:earth",

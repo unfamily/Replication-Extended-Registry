@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "createaddition:tesla_coil"
-  },
+  "input": "createaddition:tesla_coil",
   "matter": [
     {
       "type": "replication:earth",

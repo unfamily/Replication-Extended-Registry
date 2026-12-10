@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:rewind"
-  },
+  "input": "ars_nouveau:rewind",
   "matter": [
     {
       "type": "replication:earth",

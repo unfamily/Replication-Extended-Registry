@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:void_jaw"
-  },
+  "input": "cataclysm:void_jaw",
   "matter": [
     {
       "type": "replication:earth",

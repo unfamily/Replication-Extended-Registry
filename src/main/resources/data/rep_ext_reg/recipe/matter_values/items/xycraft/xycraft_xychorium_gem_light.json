@@ -6,7 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": { "item": "xycraft_world:xychorium_gem_light" },
+  "input": "xycraft_world:xychorium_gem_light",
   "matter": [
     { "type": "replication:earth", "amount": 1 },
     { "type": "replication:organic", "amount": 1 },

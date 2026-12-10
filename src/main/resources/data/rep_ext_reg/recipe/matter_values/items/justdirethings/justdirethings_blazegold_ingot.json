@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "justdirethings:blazegold_ingot"
-  },
+  "input": "justdirethings:blazegold_ingot",
   "matter": [
     {
       "type": "replication:earth",

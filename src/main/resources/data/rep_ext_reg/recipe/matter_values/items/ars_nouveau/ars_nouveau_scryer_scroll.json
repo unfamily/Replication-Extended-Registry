@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:scryer_scroll"
-  },
+  "input": "ars_nouveau:scryer_scroll",
   "matter": [
     {
       "type": "replication:earth",

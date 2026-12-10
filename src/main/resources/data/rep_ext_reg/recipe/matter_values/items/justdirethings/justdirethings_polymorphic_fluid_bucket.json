@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "justdirethings:polymorphic_fluid_bucket"
-  },
+  "input": "justdirethings:polymorphic_fluid_bucket",
   "matter": [
     {
       "type": "replication:metallic",

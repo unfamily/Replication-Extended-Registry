@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:proximity_projection_keys"
-  },
+  "input": "mahoutsukai:proximity_projection_keys",
   "matter": [
     {
       "type": "replication:nether",

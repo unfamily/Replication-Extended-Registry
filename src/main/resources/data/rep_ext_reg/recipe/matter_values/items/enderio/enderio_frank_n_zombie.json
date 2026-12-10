@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:frank_n_zombie"
-  },
+  "input": "enderio:frank_n_zombie",
   "matter": [
     {
       "type": "replication:earth",

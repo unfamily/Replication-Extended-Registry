@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_borrowed_authority"
-  },
+  "input": "mahoutsukai:scroll_borrowed_authority",
   "matter": [
     {
       "type": "replication:earth",

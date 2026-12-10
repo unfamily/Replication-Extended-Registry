@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:carbon_fibre_strands"
-  },
+  "input": "oritech:carbon_fibre_strands",
   "matter": [
     {
       "type": "replication:earth",

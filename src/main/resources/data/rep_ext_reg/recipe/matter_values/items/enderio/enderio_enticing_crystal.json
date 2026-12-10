@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:enticing_crystal"
-  },
+  "input": "enderio:enticing_crystal",
   "matter": [
     {
       "type": "replication:earth",

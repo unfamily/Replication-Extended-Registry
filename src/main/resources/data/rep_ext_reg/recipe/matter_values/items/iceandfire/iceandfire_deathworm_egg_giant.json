@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:deathworm_egg_giant"
-  },
+  "input": "iceandfire:deathworm_egg_giant",
   "matter": [
     {
       "type": "replication:organic",

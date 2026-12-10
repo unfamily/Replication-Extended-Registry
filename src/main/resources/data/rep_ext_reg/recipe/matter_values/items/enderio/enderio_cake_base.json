@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:cake_base"
-  },
+  "input": "enderio:cake_base",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:ochrum"
-  },
+  "input": "create:ochrum",
   "matter": [
     {
       "type": "replication:earth",

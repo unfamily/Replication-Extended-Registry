@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "appflux:redstone_crystal"
-  },
+  "input": "appflux:redstone_crystal",
   "matter": [
     {
       "type": "replication:living",

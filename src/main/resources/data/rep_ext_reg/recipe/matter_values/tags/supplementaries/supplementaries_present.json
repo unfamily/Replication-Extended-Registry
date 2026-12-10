@@ -1,14 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
-      "modid": "supplementaries"
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "supplementaries:present"
+      }
     }
   ],
-  "type": "replication:matter_value",
-  "input": {
-    "tag": "supplementaries:present"
-  },
+    "type": "replication:matter_value",
+  "input": "#supplementaries:present",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:royal_jelly_bottle"
-  },
+  "input": "the_bumblezone:royal_jelly_bottle",
   "matter": [
     {
       "type": "replication:earth",

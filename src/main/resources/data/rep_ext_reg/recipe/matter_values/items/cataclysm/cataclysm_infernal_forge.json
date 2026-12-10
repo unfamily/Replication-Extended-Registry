@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:infernal_forge"
-  },
+  "input": "cataclysm:infernal_forge",
   "matter": [
     {
       "type": "replication:earth",

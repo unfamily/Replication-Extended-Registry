@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:dread_key"
-  },
+  "input": "iceandfire:dread_key",
   "matter": [
     {
       "type": "replication:metallic",

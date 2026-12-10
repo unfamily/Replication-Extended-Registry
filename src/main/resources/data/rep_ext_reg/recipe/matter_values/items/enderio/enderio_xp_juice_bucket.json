@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:xp_juice_bucket"
-  },
+  "input": "enderio:xp_juice_bucket",
   "matter": [
     {
       "type": "replication:earth",

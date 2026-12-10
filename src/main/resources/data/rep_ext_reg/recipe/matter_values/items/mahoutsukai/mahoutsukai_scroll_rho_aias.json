@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_rho_aias"
-  },
+  "input": "mahoutsukai:scroll_rho_aias",
   "matter": [
     {
       "type": "replication:earth",

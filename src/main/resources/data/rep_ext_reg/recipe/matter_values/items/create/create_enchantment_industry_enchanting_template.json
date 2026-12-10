@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create_enchantment_industry:enchanting_template"
-  },
+  "input": "create_enchantment_industry:enchanting_template",
   "matter": [
     {
       "type": "replication:earth",

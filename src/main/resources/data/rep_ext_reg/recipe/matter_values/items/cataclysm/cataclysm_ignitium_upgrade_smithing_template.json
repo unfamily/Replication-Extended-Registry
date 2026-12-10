@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:ignitium_upgrade_smithing_template"
-  },
+  "input": "cataclysm:ignitium_upgrade_smithing_template",
   "matter": [
     {
       "type": "replication:nether",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "justdirethings:unrefined_t4_fluid_bucket"
-  },
+  "input": "justdirethings:unrefined_t4_fluid_bucket",
   "matter": [
     {
       "type": "replication:metallic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:grains_of_infinity"
-  },
+  "input": "enderio:grains_of_infinity",
   "matter": [
     {
       "type": "replication:earth",

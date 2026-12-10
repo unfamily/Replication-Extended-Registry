@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "justdirethings:celestigem"
-  },
+  "input": "justdirethings:celestigem",
   "matter": [
     {
       "type": "replication:earth",

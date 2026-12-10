@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ae2:flawed_budding_quartz"
-  },
+  "input": "ae2:flawed_budding_quartz",
   "matter": [
     {
       "type": "replication:living",

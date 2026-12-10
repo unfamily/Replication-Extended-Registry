@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:void_jar"
-  },
+  "input": "ars_nouveau:void_jar",
   "matter": [
     {
       "type": "replication:earth",

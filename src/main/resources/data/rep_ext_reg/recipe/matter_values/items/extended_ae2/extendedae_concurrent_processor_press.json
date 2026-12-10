@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:concurrent_processor_press"
-  },
+  "input": "extendedae:concurrent_processor_press",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "productivebees:obsidian_shard"
-  },
+  "input": "productivebees:obsidian_shard",
   "matter": [
     {
       "type": "replication:earth",

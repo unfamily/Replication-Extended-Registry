@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "tombstone:gemstone_of_merchant"
-  },
+  "input": "tombstone:gemstone_of_merchant",
   "matter": [
     {
       "type": "replication:earth",

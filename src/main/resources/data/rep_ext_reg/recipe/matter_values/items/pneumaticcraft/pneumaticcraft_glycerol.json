@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "pneumaticcraft:glycerol"
-  },
+  "input": "pneumaticcraft:glycerol",
   "matter": [
     {
       "type": "replication:earth",

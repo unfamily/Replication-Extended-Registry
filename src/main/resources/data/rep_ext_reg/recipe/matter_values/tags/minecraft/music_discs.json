@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:music_discs"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:music_discs" },
+  "input": "#c:music_discs",
   "matter": [
     { "type": "replication:precious", "amount": 4 },
 	{ "type": "replication:quantum", "amount": 1 }

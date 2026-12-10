@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:crystalline_flower"
-  },
+  "input": "the_bumblezone:crystalline_flower",
   "matter": [
     {
       "type": "replication:earth",

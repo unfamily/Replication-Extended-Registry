@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:wildwood_plate"
-  },
+  "input": "rootsclassic:wildwood_plate",
   "matter": [
     {
       "type": "replication:earth",

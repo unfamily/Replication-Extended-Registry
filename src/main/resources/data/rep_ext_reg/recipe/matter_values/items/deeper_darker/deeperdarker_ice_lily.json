@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:ice_lily"
-  },
+  "input": "deeperdarker:ice_lily",
   "matter": [
     {
       "type": "replication:organic",

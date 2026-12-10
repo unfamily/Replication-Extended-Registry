@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:crushing_wheel"
-  },
+  "input": "create:crushing_wheel",
   "matter": [
     {
       "type": "replication:earth",

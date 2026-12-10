@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "advanced_ae:shattered_singularity"
-  },
+  "input": "advanced_ae:shattered_singularity",
   "matter": [
     {
       "type": "replication:earth",

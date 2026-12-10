@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:arcanist_leggings"
-  },
+  "input": "ars_nouveau:arcanist_leggings",
   "matter": [
     {
       "type": "replication:earth",

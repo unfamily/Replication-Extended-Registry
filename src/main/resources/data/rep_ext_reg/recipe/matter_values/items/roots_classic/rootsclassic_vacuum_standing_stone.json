@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:vacuum_standing_stone"
-  },
+  "input": "rootsclassic:vacuum_standing_stone",
   "matter": [
     {
       "type": "replication:earth",

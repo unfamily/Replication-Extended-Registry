@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:liquid_sunshine_bucket"
-  },
+  "input": "enderio:liquid_sunshine_bucket",
   "matter": [
     {
       "type": "replication:earth",

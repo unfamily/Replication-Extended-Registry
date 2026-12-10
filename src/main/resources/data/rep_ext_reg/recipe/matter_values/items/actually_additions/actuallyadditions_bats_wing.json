@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:bats_wing"
-  },
+  "input": "actuallyadditions:bats_wing",
   "matter": [
     {
       "type": "replication:earth",

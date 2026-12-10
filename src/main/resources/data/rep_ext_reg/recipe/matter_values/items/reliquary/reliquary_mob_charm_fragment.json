@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "reliquary:mob_charm_fragment"
-  },
+  "input": "reliquary:mob_charm_fragment",
   "matter": [
     {
       "type": "replication:organic",

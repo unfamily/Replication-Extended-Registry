@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:glyph_summon_decoy"
-  },
+  "input": "ars_nouveau:glyph_summon_decoy",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:blooming_sculk_stone"
-  },
+  "input": "deeperdarker:blooming_sculk_stone",
   "matter": [
     {
       "type": "replication:organic",

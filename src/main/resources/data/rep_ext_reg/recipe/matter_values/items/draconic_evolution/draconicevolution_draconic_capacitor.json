@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:draconic_capacitor"
-  },
+  "input": "draconicevolution:draconic_capacitor",
   "matter": [
     {
       "type": "replication:earth",

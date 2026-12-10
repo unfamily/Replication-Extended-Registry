@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:essence_knowing"
-  },
+  "input": "the_bumblezone:essence_knowing",
   "matter": [
     {
       "type": "replication:earth",

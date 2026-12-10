@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:mystic_staff"
-  },
+  "input": "mahoutsukai:mystic_staff",
   "matter": [
     {
       "type": "replication:nether",

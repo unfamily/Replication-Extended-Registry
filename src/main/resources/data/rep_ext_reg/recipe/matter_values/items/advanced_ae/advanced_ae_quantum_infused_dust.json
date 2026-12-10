@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "advanced_ae:quantum_infused_dust"
-  },
+  "input": "advanced_ae:quantum_infused_dust",
   "matter": [
     {
       "type": "replication:earth",

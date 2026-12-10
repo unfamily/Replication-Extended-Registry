@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:dust_charcoal"
-  },
+  "input": "mekanism:dust_charcoal",
   "matter": [
     {
       "type": "replication:earth",

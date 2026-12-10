@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "productivebees:configurable_honeycomb"
-  },
+  "input": "productivebees:configurable_honeycomb",
   "matter": [
     {
       "type": "replication:organic",

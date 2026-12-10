@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:asurine"
-  },
+  "input": "create:asurine",
   "matter": [
     {
       "type": "replication:earth",

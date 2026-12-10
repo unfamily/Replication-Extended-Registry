@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:industrial_insulation_block"
-  },
+  "input": "enderio:industrial_insulation_block",
   "matter": [
     {
       "type": "replication:earth",

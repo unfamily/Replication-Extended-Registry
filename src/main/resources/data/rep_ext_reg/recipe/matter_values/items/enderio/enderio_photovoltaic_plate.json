@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:photovoltaic_plate"
-  },
+  "input": "enderio:photovoltaic_plate",
   "matter": [
     {
       "type": "replication:earth",

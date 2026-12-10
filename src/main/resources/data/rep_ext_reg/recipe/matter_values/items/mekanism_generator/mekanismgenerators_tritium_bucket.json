@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanismgenerators:tritium_bucket"
-  },
+  "input": "mekanismgenerators:tritium_bucket",
   "matter": [
     {
       "type": "replication:earth",

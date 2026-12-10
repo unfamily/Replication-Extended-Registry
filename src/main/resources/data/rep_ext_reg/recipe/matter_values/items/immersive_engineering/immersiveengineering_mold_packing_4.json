@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:mold_packing_4"
-  },
+  "input": "immersiveengineering:mold_packing_4",
   "matter": [
     {
       "type": "replication:metallic",

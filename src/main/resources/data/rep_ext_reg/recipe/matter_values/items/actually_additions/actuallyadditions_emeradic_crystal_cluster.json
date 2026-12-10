@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:emeradic_crystal_cluster"
-  },
+  "input": "actuallyadditions:emeradic_crystal_cluster",
   "matter": [
     {
       "type": "replication:metallic",

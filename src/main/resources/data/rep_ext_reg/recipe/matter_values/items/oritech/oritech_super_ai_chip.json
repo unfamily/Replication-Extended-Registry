@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:super_ai_chip"
-  },
+  "input": "oritech:super_ai_chip",
   "matter": [
     {
       "type": "replication:earth",

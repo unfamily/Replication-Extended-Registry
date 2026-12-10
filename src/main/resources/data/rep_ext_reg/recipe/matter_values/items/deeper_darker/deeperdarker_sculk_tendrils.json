@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:sculk_tendrils"
-  },
+  "input": "deeperdarker:sculk_tendrils",
   "matter": [
     {
       "type": "replication:organic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:sylvan_robe"
-  },
+  "input": "rootsclassic:sylvan_robe",
   "matter": [
     {
       "type": "replication:earth",

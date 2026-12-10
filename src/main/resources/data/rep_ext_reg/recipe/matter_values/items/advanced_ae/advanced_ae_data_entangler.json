@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "advanced_ae:data_entangler"
-  },
+  "input": "advanced_ae:data_entangler",
   "matter": [
     {
       "type": "replication:earth",

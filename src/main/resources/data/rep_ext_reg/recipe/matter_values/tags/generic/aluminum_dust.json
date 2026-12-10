@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:dusts/aluminum"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:dusts/aluminum" },
+  "input": "#c:dusts/aluminum",
   "matter": [
     { "type": "replication:metallic", "amount": 9 },
     { "type": "replication:precious", "amount": 9 }

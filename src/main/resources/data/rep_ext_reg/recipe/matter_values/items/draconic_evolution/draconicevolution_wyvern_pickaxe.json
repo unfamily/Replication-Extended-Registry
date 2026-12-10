@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:wyvern_pickaxe"
-  },
+  "input": "draconicevolution:wyvern_pickaxe",
   "matter": [
     {
       "type": "replication:earth",

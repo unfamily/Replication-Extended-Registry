@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/plastic"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:ingots/plastic" },
+  "input": "#c:ingots/plastic",
   "matter": [
     { "type": "replication:organic", "amount": 9 },
     { "type": "replication:precious", "amount": 2 }

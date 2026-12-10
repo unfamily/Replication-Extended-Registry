@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:canola_oil_bucket"
-  },
+  "input": "actuallyadditions:canola_oil_bucket",
   "matter": [
     {
       "type": "replication:earth",

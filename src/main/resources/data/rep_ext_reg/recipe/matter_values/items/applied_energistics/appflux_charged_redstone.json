@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "appflux:charged_redstone"
-  },
+  "input": "appflux:charged_redstone",
   "matter": [
     {
       "type": "replication:living",

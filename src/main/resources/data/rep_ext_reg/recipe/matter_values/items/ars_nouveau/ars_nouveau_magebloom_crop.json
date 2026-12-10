@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:magebloom_crop"
-  },
+  "input": "ars_nouveau:magebloom_crop",
   "matter": [
     {
       "type": "replication:earth",

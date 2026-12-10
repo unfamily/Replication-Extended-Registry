@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:advanced_computing_engine"
-  },
+  "input": "oritech:advanced_computing_engine",
   "matter": [
     {
       "type": "replication:earth",

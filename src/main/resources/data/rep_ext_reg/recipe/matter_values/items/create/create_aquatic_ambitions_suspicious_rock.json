@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create_aquatic_ambitions:suspicious_rock"
-  },
+  "input": "create_aquatic_ambitions:suspicious_rock",
   "matter": [
     {
       "type": "replication:earth",

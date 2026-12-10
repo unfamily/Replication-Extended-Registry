@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:mycelial_reactor"
-  },
+  "input": "industrialforegoing:mycelial_reactor",
   "matter": [
     {
       "type": "replication:metallic",

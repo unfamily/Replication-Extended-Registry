@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:entro_dust"
-  },
+  "input": "extendedae:entro_dust",
   "matter": [
     {
       "type": "replication:earth",

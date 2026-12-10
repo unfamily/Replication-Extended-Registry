@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_boundary_gravity"
-  },
+  "input": "mahoutsukai:scroll_boundary_gravity",
   "matter": [
     {
       "type": "replication:earth",

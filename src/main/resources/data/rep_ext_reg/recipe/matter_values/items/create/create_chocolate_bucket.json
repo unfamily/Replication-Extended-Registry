@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:chocolate_bucket"
-  },
+  "input": "create:chocolate_bucket",
   "matter": [
     {
       "type": "replication:earth",

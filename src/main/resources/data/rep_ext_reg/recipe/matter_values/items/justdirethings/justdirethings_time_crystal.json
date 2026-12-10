@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "justdirethings:time_crystal"
-  },
+  "input": "justdirethings:time_crystal",
   "matter": [
     {
       "type": "replication:earth",

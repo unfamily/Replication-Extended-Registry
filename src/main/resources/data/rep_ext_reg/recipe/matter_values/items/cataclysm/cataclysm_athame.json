@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:athame"
-  },
+  "input": "cataclysm:athame",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:essence_of_the_storm"
-  },
+  "input": "cataclysm:essence_of_the_storm",
   "matter": [
     {
       "type": "replication:living",

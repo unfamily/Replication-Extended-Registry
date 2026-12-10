@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ae2:fluix_shovel"
-  },
+  "input": "ae2:fluix_shovel",
   "matter": [
     {
       "type": "replication:earth",

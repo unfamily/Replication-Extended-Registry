@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:machine_frame_advanced"
-  },
+  "input": "industrialforegoing:machine_frame_advanced",
   "matter": [
     {
       "type": "replication:earth",

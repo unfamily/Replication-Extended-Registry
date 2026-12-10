@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:bullet_dragons_breath"
-  },
+  "input": "immersiveengineering:bullet_dragons_breath",
   "matter": [
     {
       "type": "replication:earth",

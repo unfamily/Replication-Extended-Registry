@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:ignitium_ingot"
-  },
+  "input": "cataclysm:ignitium_ingot",
   "matter": [
     {
       "type": "replication:living",

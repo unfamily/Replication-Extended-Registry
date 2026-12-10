@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:dust_saltpeter"
-  },
+  "input": "immersiveengineering:dust_saltpeter",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "modern_industrialization:lapis_tiny_dust"
-  },
+  "input": "modern_industrialization:lapis_tiny_dust",
   "matter": [
     {
       "type": "replication:earth",

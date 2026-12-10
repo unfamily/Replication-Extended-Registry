@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:clear_glass"
-  },
+  "input": "enderio:clear_glass",
   "matter": [
     {
       "type": "replication:earth",

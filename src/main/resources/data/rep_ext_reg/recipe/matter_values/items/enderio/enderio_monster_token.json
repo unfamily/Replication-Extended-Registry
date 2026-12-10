@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:monster_token"
-  },
+  "input": "enderio:monster_token",
   "matter": [
     {
       "type": "replication:earth",

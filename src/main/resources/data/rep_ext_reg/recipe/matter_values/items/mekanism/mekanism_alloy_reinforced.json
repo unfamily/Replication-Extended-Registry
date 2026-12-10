@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:alloy_reinforced"
-  },
+  "input": "mekanism:alloy_reinforced",
   "matter": [
     {
       "type": "replication:metallic",

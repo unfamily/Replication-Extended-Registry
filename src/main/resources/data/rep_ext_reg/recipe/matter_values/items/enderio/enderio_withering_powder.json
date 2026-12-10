@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:withering_powder"
-  },
+  "input": "enderio:withering_powder",
   "matter": [
     {
       "type": "replication:earth",

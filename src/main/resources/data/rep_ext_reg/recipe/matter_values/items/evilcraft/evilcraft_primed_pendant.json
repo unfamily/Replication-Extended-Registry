@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:primed_pendant"
-  },
+  "input": "evilcraft:primed_pendant",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "tombstone:receptacle_of_soul"
-  },
+  "input": "tombstone:receptacle_of_soul",
   "matter": [
     {
       "type": "replication:earth",

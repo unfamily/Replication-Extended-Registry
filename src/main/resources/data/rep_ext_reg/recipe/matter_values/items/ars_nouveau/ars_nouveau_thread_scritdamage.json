@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:thread_scritdamage"
-  },
+  "input": "ars_nouveau:thread_scritdamage",
   "matter": [
     {
       "type": "replication:earth",

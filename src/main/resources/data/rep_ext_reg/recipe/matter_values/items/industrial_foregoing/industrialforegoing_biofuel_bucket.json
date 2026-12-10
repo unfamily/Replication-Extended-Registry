@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:biofuel_bucket"
-  },
+  "input": "industrialforegoing:biofuel_bucket",
   "matter": [
     {
       "type": "replication:earth",

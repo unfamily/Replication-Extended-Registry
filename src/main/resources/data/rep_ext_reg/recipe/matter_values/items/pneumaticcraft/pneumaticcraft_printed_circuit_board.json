@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "pneumaticcraft:printed_circuit_board"
-  },
+  "input": "pneumaticcraft:printed_circuit_board",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:vapor_of_levity_bucket"
-  },
+  "input": "enderio:vapor_of_levity_bucket",
   "matter": [
     {
       "type": "replication:earth",

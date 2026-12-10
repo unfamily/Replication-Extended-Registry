@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:ancient_metal_nugget"
-  },
+  "input": "cataclysm:ancient_metal_nugget",
   "matter": [
     {
       "type": "replication:living",

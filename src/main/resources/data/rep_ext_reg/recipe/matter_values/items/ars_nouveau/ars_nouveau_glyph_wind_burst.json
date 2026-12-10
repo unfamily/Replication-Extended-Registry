@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:glyph_wind_burst"
-  },
+  "input": "ars_nouveau:glyph_wind_burst",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:precision_mechanism"
-  },
+  "input": "create:precision_mechanism",
   "matter": [
     {
       "type": "replication:metallic",

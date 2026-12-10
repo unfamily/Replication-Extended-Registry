@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:honeyed_apple"
-  },
+  "input": "create:honeyed_apple",
   "matter": [
     {
       "type": "replication:earth",

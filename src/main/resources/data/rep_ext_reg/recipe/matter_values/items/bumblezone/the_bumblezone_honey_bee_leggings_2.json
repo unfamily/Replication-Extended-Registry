@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:honey_bee_leggings_2"
-  },
+  "input": "the_bumblezone:honey_bee_leggings_2",
   "matter": [
     {
       "type": "replication:earth",

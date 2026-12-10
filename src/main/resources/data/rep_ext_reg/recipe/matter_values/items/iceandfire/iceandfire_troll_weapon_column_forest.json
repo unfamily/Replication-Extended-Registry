@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:troll_weapon_column_forest"
-  },
+  "input": "iceandfire:troll_weapon_column_forest",
   "matter": [
     {
       "type": "replication:earth",

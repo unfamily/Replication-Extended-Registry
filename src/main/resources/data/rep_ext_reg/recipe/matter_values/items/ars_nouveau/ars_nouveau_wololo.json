@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:wololo"
-  },
+  "input": "ars_nouveau:wololo",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:fused_quartz"
-  },
+  "input": "enderio:fused_quartz",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:charged_runic_focus"
-  },
+  "input": "rootsclassic:charged_runic_focus",
   "matter": [
     {
       "type": "replication:earth",

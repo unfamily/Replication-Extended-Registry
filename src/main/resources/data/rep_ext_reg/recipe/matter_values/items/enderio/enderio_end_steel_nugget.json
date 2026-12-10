@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:end_steel_nugget"
-  },
+  "input": "enderio:end_steel_nugget",
   "matter": [
     {
       "type": "replication:earth",

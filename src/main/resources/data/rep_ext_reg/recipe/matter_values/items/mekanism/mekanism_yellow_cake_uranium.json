@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:yellow_cake_uranium"
-  },
+  "input": "mekanism:yellow_cake_uranium",
   "matter": [
     {
       "type": "replication:metallic",

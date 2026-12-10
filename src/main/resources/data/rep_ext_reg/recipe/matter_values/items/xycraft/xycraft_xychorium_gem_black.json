@@ -6,7 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": { "item": "xycraft_world:xychorium_gem_dark" },
+  "input": "xycraft_world:xychorium_gem_dark",
   "matter": [
     { "type": "replication:earth", "amount": 1 },
     { "type": "replication:ender", "amount": 2 },

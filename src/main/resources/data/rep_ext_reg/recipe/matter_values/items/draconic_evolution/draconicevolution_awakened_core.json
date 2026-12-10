@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:awakened_core"
-  },
+  "input": "draconicevolution:awakened_core",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:murky_bucket"
-  },
+  "input": "mahoutsukai:murky_bucket",
   "matter": [
     {
       "type": "replication:metallic",

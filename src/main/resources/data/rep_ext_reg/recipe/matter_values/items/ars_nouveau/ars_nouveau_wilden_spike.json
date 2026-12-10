@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:wilden_spike"
-  },
+  "input": "ars_nouveau:wilden_spike",
   "matter": [
     {
       "type": "replication:earth",

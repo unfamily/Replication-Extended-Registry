@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:shader_bag_epic"
-  },
+  "input": "immersiveengineering:shader_bag_epic",
   "matter": [
     {
       "type": "replication:earth",

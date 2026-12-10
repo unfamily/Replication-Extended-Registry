@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:unholy_intelligence"
-  },
+  "input": "oritech:unholy_intelligence",
   "matter": [
     {
       "type": "replication:earth",

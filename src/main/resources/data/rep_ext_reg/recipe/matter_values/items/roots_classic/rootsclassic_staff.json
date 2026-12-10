@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:staff"
-  },
+  "input": "rootsclassic:staff",
   "matter": [
     {
       "type": "replication:earth",

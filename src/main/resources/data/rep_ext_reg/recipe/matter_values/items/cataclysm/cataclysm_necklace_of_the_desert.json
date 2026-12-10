@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:necklace_of_the_desert"
-  },
+  "input": "cataclysm:necklace_of_the_desert",
   "matter": [
     {
       "type": "replication:earth",

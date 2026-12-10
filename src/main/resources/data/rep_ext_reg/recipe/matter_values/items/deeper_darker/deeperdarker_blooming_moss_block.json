@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:blooming_moss_block"
-  },
+  "input": "deeperdarker:blooming_moss_block",
   "matter": [
     {
       "type": "replication:organic",

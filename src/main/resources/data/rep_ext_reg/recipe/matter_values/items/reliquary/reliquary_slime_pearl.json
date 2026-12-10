@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "reliquary:slime_pearl"
-  },
+  "input": "reliquary:slime_pearl",
   "matter": [
     {
       "type": "replication:organic",

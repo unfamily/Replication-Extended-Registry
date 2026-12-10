@@ -1,14 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
-      "modid": "mysticalagriculture"
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "mysticalagriculture:seeds"
+      }
     }
   ],
-  "type": "replication:matter_value",
-  "input": {
-    "tag": "mysticalagriculture:seeds"
-  },
+    "type": "replication:matter_value",
+  "input": "#mysticalagriculture:seeds",
   "matter": [
     {
       "type": "replication:earth",

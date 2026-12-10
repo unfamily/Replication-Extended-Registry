@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:location_printout"
-  },
+  "input": "enderio:location_printout",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:suspicious_seed"
-  },
+  "input": "enderio:suspicious_seed",
   "matter": [
     {
       "type": "replication:earth",

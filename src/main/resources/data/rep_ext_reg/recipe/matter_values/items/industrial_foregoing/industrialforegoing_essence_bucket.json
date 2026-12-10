@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:essence_bucket"
-  },
+  "input": "industrialforegoing:essence_bucket",
   "matter": [
     {
       "type": "replication:earth",

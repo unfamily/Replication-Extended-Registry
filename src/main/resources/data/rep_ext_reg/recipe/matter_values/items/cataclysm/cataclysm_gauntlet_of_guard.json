@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:gauntlet_of_guard"
-  },
+  "input": "cataclysm:gauntlet_of_guard",
   "matter": [
     {
       "type": "replication:earth",

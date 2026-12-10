@@ -1,12 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
-      "modid": "theurgy"
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "theurgy:alchemical_salts"
+      }
     }
   ],
-  "type": "replication:matter_value",
-  "input": { "tag": "theurgy:alchemical_salts" },
+    "type": "replication:matter_value",
+  "input": "#theurgy:alchemical_salts",
   "matter": [
     { "type": "replication:earth", "amount": 4 },
     { "type": "replication:organic", "amount": 4 }

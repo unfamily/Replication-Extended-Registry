@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:solidified_experience"
-  },
+  "input": "actuallyadditions:solidified_experience",
   "matter": [
     {
       "type": "replication:nether",

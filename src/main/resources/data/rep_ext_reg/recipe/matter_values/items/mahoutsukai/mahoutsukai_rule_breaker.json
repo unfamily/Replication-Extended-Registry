@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:rule_breaker"
-  },
+  "input": "mahoutsukai:rule_breaker",
   "matter": [
     {
       "type": "replication:nether",

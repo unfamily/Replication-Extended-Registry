@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_summon_familiar"
-  },
+  "input": "mahoutsukai:scroll_summon_familiar",
   "matter": [
     {
       "type": "replication:earth",

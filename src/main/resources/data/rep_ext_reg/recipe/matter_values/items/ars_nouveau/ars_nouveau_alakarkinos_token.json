@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:alakarkinos_token"
-  },
+  "input": "ars_nouveau:alakarkinos_token",
   "matter": [
     {
       "type": "replication:earth",

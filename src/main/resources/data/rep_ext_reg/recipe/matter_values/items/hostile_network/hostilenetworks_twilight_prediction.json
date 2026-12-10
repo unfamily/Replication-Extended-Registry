@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "hostilenetworks:twilight_prediction"
-  },
+  "input": "hostilenetworks:twilight_prediction",
   "matter": [
     {
       "type": "replication:earth",

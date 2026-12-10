@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:brazier_relay"
-  },
+  "input": "ars_nouveau:brazier_relay",
   "matter": [
     {
       "type": "replication:earth",

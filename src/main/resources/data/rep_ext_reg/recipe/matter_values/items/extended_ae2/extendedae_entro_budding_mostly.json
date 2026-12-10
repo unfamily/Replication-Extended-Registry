@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:entro_budding_mostly"
-  },
+  "input": "extendedae:entro_budding_mostly",
   "matter": [
     {
       "type": "replication:earth",

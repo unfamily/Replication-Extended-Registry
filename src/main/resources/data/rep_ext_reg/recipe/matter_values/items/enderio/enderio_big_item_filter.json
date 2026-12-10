@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:big_item_filter"
-  },
+  "input": "enderio:big_item_filter",
   "matter": [
     {
       "type": "replication:earth",

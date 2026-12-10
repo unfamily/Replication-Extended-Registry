@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoingsouls:soul_surge"
-  },
+  "input": "industrialforegoingsouls:soul_surge",
   "matter": [
     {
       "type": "replication:metallic",

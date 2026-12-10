@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "justdirethings:eclipsealloy_ingot"
-  },
+  "input": "justdirethings:eclipsealloy_ingot",
   "matter": [
     {
       "type": "replication:earth",

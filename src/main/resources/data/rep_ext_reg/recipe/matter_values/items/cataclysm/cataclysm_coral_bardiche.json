@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:coral_bardiche"
-  },
+  "input": "cataclysm:coral_bardiche",
   "matter": [
     {
       "type": "replication:earth",

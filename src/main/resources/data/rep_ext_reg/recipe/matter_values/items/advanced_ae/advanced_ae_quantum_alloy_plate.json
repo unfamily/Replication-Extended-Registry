@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "advanced_ae:quantum_alloy_plate"
-  },
+  "input": "advanced_ae:quantum_alloy_plate",
   "matter": [
     {
       "type": "replication:earth",

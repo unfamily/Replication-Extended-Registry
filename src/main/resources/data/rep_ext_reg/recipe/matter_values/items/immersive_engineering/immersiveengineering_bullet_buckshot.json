@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:bullet_buckshot"
-  },
+  "input": "immersiveengineering:bullet_buckshot",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:circuit_cutter"
-  },
+  "input": "extendedae:circuit_cutter",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "createaddition:electrum_wire"
-  },
+  "input": "createaddition:electrum_wire",
   "matter": [
     {
       "type": "replication:earth",

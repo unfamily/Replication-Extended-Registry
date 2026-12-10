@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanismgenerators:fusion_fuel_bucket"
-  },
+  "input": "mekanismgenerators:fusion_fuel_bucket",
   "matter": [
     {
       "type": "replication:earth",

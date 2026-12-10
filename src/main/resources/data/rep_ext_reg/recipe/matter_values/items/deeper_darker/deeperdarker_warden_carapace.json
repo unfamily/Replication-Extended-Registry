@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:warden_carapace"
-  },
+  "input": "deeperdarker:warden_carapace",
   "matter": [
     {
       "type": "replication:organic",

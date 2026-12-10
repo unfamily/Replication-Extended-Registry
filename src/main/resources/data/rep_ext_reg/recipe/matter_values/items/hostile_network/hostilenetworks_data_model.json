@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "hostilenetworks:data_model"
-  },
+  "input": "hostilenetworks:data_model",
   "matter": [
     {
       "type": "replication:earth",

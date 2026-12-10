@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:ender_tear"
-  },
+  "input": "evilcraft:ender_tear",
   "matter": [
     {
       "type": "replication:earth",

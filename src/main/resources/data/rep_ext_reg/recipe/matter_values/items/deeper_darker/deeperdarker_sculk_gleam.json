@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:sculk_gleam"
-  },
+  "input": "deeperdarker:sculk_gleam",
   "matter": [
     {
       "type": "replication:organic",

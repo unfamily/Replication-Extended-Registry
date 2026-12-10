@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:draconium_chest"
-  },
+  "input": "draconicevolution:draconium_chest",
   "matter": [
     {
       "type": "replication:earth",

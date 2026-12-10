@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:enori_crystal"
-  },
+  "input": "actuallyadditions:enori_crystal",
   "matter": [
     {
       "type": "replication:metallic",

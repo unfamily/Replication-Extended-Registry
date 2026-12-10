@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "supplementaries:raked_gravel"
-  },
+  "input": "supplementaries:raked_gravel",
   "matter": [
     {
       "type": "replication:earth",

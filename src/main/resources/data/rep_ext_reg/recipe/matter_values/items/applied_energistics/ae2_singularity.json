@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ae2:singularity"
-  },
+  "input": "ae2:singularity",
   "matter": [
     {
       "type": "replication:earth",

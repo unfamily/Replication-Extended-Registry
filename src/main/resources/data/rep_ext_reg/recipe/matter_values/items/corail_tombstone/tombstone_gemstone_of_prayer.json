@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "tombstone:gemstone_of_prayer"
-  },
+  "input": "tombstone:gemstone_of_prayer",
   "matter": [
     {
       "type": "replication:earth",

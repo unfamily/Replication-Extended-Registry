@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ae2:calculation_processor"
-  },
+  "input": "ae2:calculation_processor",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:uranium_pellet"
-  },
+  "input": "oritech:uranium_pellet",
   "matter": [
     {
       "type": "replication:metallic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:biodiesel_bucket"
-  },
+  "input": "immersiveengineering:biodiesel_bucket",
   "matter": [
     {
       "type": "replication:earth",

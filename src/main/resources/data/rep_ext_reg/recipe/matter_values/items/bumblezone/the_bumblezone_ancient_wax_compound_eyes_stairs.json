@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:ancient_wax_compound_eyes_stairs"
-  },
+  "input": "the_bumblezone:ancient_wax_compound_eyes_stairs",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:heisenberg_compensator"
-  },
+  "input": "oritech:heisenberg_compensator",
   "matter": [
     {
       "type": "replication:earth",

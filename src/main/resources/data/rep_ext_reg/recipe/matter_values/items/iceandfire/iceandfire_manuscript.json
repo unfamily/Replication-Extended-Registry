@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:manuscript"
-  },
+  "input": "iceandfire:manuscript",
   "matter": [
     {
       "type": "replication:earth",

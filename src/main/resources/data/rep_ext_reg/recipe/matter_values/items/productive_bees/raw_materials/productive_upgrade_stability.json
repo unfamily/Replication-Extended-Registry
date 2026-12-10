@@ -6,7 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": { "item": "productivelib:upgrade_stability" },
+  "input": "productivelib:upgrade_stability",
   "matter": [
     { "type": "replication:earth", "amount": 11 },
     { "type": "replication:organic", "amount": 4 },

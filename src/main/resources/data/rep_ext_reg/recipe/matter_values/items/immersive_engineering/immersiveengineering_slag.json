@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:slag"
-  },
+  "input": "immersiveengineering:slag",
   "matter": [
     {
       "type": "replication:earth",

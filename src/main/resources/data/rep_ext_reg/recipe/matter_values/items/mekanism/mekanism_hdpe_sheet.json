@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:hdpe_sheet"
-  },
+  "input": "mekanism:hdpe_sheet",
   "matter": [
     {
       "type": "replication:earth",

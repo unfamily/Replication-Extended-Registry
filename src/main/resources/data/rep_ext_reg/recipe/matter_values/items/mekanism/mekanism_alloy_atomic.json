@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:alloy_atomic"
-  },
+  "input": "mekanism:alloy_atomic",
   "matter": [
     {
       "type": "replication:metallic",

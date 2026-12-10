@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "advanced_ae:quantum_multi_threader"
-  },
+  "input": "advanced_ae:quantum_multi_threader",
   "matter": [
     {
       "type": "replication:earth",

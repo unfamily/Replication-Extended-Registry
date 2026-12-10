@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_selective_displacement"
-  },
+  "input": "mahoutsukai:scroll_selective_displacement",
   "matter": [
     {
       "type": "replication:earth",

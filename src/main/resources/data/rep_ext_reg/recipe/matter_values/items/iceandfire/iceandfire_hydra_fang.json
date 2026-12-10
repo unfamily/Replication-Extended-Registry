@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:hydra_fang"
-  },
+  "input": "iceandfire:hydra_fang",
   "matter": [
     {
       "type": "replication:organic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:broom_part"
-  },
+  "input": "evilcraft:broom_part",
   "matter": [
     {
       "type": "replication:earth",

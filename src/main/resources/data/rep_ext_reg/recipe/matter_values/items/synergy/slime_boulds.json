@@ -6,7 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": { "item": "synergy:slime_boulds" },
+  "input": "synergy:slime_boulds",
   "matter": [
     { "type": "replication:living", "amount": 2 },
     { "type": "replication:organic", "amount": 1 },

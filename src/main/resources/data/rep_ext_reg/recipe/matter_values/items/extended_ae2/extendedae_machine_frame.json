@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:machine_frame"
-  },
+  "input": "extendedae:machine_frame",
   "matter": [
     {
       "type": "replication:earth",

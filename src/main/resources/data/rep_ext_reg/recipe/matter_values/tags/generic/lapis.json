@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:dusts/lapis"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:dusts/lapis" },
+  "input": "#c:dusts/lapis",
   "matter": [
     { "type": "replication:precious", "amount": 30},
     { "type": "replication:metallic", "amount": 30}

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:light_bulb"
-  },
+  "input": "immersiveengineering:light_bulb",
   "matter": [
     {
       "type": "replication:earth",

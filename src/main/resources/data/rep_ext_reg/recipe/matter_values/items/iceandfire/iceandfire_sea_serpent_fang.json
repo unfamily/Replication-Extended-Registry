@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:sea_serpent_fang"
-  },
+  "input": "iceandfire:sea_serpent_fang",
   "matter": [
     {
       "type": "replication:organic",

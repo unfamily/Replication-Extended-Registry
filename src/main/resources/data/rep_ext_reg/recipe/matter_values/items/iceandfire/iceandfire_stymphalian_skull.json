@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:stymphalian_skull"
-  },
+  "input": "iceandfire:stymphalian_skull",
   "matter": [
     {
       "type": "replication:organic",

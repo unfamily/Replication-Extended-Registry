@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:echo_soil"
-  },
+  "input": "deeperdarker:echo_soil",
   "matter": [
     {
       "type": "replication:organic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_weapon_shooter"
-  },
+  "input": "mahoutsukai:scroll_weapon_shooter",
   "matter": [
     {
       "type": "replication:earth",

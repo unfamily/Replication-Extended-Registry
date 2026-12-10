@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:wand_of_symmetry"
-  },
+  "input": "create:wand_of_symmetry",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:fire_dragon_heart"
-  },
+  "input": "iceandfire:fire_dragon_heart",
   "matter": [
     {
       "type": "replication:organic",

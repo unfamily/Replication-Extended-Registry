@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:raw_ore_meat_bucket"
-  },
+  "input": "industrialforegoing:raw_ore_meat_bucket",
   "matter": [
     {
       "type": "replication:earth",

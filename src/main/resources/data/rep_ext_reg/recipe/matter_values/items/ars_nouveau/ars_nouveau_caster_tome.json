@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:caster_tome"
-  },
+  "input": "ars_nouveau:caster_tome",
   "matter": [
     {
       "type": "replication:earth",

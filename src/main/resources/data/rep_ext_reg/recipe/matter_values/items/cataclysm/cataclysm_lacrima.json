@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:lacrima"
-  },
+  "input": "cataclysm:lacrima",
   "matter": [
     {
       "type": "replication:living",

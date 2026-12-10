@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:lens_of_color"
-  },
+  "input": "actuallyadditions:lens_of_color",
   "matter": [
     {
       "type": "replication:earth",

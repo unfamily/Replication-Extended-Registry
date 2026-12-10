@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:spell_powder"
-  },
+  "input": "rootsclassic:spell_powder",
   "matter": [
     {
       "type": "replication:earth",

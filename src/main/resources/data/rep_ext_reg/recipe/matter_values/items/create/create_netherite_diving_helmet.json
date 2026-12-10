@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:netherite_diving_helmet"
-  },
+  "input": "create:netherite_diving_helmet",
   "matter": [
     {
       "type": "replication:earth",

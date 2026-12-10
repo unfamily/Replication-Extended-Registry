@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "powah:binding_card_dim"
-  },
+  "input": "powah:binding_card_dim",
   "matter": [
     {
       "type": "replication:organic",

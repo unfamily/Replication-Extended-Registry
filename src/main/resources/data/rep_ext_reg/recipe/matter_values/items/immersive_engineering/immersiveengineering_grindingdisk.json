@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:grindingdisk"
-  },
+  "input": "immersiveengineering:grindingdisk",
   "matter": [
     {
       "type": "replication:earth",

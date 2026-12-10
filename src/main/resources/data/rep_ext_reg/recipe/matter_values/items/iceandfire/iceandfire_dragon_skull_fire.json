@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:dragon_skull_fire"
-  },
+  "input": "iceandfire:dragon_skull_fire",
   "matter": [
     {
       "type": "replication:organic",

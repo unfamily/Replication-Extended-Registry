@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:source_gem"
-  },
+  "input": "ars_nouveau:source_gem",
   "matter": [
     {
       "type": "replication:earth",

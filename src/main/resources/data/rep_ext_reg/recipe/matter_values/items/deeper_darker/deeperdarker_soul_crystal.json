@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:soul_crystal"
-  },
+  "input": "deeperdarker:soul_crystal",
   "matter": [
     {
       "type": "replication:organic",

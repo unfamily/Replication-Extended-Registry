@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:dragonegg_blue"
-  },
+  "input": "iceandfire:dragonegg_blue",
   "matter": [
     {
       "type": "replication:earth",

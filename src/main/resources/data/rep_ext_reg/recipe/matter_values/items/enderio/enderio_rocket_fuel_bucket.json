@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:rocket_fuel_bucket"
-  },
+  "input": "enderio:rocket_fuel_bucket",
   "matter": [
     {
       "type": "replication:earth",

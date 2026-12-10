@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:greater_experience_gem"
-  },
+  "input": "ars_nouveau:greater_experience_gem",
   "matter": [
     {
       "type": "replication:earth",

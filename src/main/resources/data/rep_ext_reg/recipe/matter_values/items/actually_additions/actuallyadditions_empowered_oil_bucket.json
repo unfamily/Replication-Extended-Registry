@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "actuallyadditions:empowered_oil_bucket"
-  },
+  "input": "actuallyadditions:empowered_oil_bucket",
   "matter": [
     {
       "type": "replication:earth",

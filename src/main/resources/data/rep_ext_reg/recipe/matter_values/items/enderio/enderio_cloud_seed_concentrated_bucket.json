@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:cloud_seed_concentrated_bucket"
-  },
+  "input": "enderio:cloud_seed_concentrated_bucket",
   "matter": [
     {
       "type": "replication:earth",

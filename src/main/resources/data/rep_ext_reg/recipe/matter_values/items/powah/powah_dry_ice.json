@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "powah:dry_ice"
-  },
+  "input": "powah:dry_ice",
   "matter": [
     {
       "type": "replication:earth",

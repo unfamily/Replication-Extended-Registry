@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:troll_weapon_trunk_frost"
-  },
+  "input": "iceandfire:troll_weapon_trunk_frost",
   "matter": [
     {
       "type": "replication:earth",

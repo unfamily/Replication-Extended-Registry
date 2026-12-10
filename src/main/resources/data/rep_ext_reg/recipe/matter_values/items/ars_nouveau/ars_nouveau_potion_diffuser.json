@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:potion_diffuser"
-  },
+  "input": "ars_nouveau:potion_diffuser",
   "matter": [
     {
       "type": "replication:earth",

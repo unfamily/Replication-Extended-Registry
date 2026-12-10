@@ -1,6 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:dusts/osmium"
+      }
+    }
+  ],
   "type": "replication:matter_value",
-  "input": { "tag": "c:dusts/osmium" },
+  "input": "#c:dusts/osmium",
   "matter": [
     { "type": "replication:metallic", "amount": 9 },
     { "type": "replication:precious", "amount": 9 }

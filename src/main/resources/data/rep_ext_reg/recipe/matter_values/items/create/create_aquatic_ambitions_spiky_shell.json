@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create_aquatic_ambitions:spiky_shell"
-  },
+  "input": "create_aquatic_ambitions:spiky_shell",
   "matter": [
     {
       "type": "replication:earth",

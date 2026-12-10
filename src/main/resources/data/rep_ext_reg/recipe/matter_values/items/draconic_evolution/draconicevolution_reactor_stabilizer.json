@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:reactor_stabilizer"
-  },
+  "input": "draconicevolution:reactor_stabilizer",
   "matter": [
     {
       "type": "replication:earth",

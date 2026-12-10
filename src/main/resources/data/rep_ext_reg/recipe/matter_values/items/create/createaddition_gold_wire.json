@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "createaddition:gold_wire"
-  },
+  "input": "createaddition:gold_wire",
   "matter": [
     {
       "type": "replication:earth",

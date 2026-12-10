@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "appmek:chemical_p2p_tunnel"
-  },
+  "input": "appmek:chemical_p2p_tunnel",
   "matter": [
     {
       "type": "replication:earth",

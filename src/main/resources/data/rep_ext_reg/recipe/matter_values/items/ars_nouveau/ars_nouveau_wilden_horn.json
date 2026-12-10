@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:wilden_horn"
-  },
+  "input": "ars_nouveau:wilden_horn",
   "matter": [
     {
       "type": "replication:earth",

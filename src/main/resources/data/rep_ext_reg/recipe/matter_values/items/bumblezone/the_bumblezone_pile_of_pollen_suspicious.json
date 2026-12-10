@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "the_bumblezone:pile_of_pollen_suspicious"
-  },
+  "input": "the_bumblezone:pile_of_pollen_suspicious",
   "matter": [
     {
       "type": "replication:earth",

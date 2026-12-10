@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:graphite_electrode"
-  },
+  "input": "immersiveengineering:graphite_electrode",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:ingot_hop_graphite"
-  },
+  "input": "immersiveengineering:ingot_hop_graphite",
   "matter": [
     {
       "type": "replication:earth",

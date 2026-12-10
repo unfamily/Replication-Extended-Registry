@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:entro_ingot"
-  },
+  "input": "extendedae:entro_ingot",
   "matter": [
     {
       "type": "replication:earth",

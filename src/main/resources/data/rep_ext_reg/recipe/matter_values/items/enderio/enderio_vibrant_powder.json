@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "enderio:vibrant_powder"
-  },
+  "input": "enderio:vibrant_powder",
   "matter": [
     {
       "type": "replication:earth",

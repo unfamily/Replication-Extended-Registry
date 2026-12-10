@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:wilden_wing"
-  },
+  "input": "ars_nouveau:wilden_wing",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "immersiveengineering:mold_bullet_casing"
-  },
+  "input": "immersiveengineering:mold_bullet_casing",
   "matter": [
     {
       "type": "replication:metallic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "draconicevolution:draconic_axe"
-  },
+  "input": "draconicevolution:draconic_axe",
   "matter": [
     {
       "type": "replication:earth",

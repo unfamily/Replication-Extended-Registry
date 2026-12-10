@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:fae_essence"
-  },
+  "input": "mahoutsukai:fae_essence",
   "matter": [
     {
       "type": "replication:organic",

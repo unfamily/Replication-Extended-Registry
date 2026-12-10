@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:assembler_matrix_crafter"
-  },
+  "input": "extendedae:assembler_matrix_crafter",
   "matter": [
     {
       "type": "replication:earth",

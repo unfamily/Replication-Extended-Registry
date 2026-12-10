@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:infernal_bulb"
-  },
+  "input": "rootsclassic:infernal_bulb",
   "matter": [
     {
       "type": "replication:earth",

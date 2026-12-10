@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:weapon_projectile_bow"
-  },
+  "input": "mahoutsukai:weapon_projectile_bow",
   "matter": [
     {
       "type": "replication:nether",

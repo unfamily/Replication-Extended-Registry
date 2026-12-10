@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "reliquary:lingering_potion"
-  },
+  "input": "reliquary:lingering_potion",
   "matter": [
     {
       "type": "replication:earth",

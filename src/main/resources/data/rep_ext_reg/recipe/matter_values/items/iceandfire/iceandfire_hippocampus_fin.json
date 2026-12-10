@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:hippocampus_fin"
-  },
+  "input": "iceandfire:hippocampus_fin",
   "matter": [
     {
       "type": "replication:organic",

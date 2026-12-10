@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:whitecurrant"
-  },
+  "input": "rootsclassic:whitecurrant",
   "matter": [
     {
       "type": "replication:earth",

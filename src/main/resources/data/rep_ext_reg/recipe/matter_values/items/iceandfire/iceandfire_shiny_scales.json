@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:shiny_scales"
-  },
+  "input": "iceandfire:shiny_scales",
   "matter": [
     {
       "type": "replication:organic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:glyph_summon_undead"
-  },
+  "input": "ars_nouveau:glyph_summon_undead",
   "matter": [
     {
       "type": "replication:earth",

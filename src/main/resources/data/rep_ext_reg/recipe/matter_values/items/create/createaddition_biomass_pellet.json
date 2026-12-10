@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "createaddition:biomass_pellet"
-  },
+  "input": "createaddition:biomass_pellet",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:troll_tusk"
-  },
+  "input": "iceandfire:troll_tusk",
   "matter": [
     {
       "type": "replication:organic",

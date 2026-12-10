@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:wixie_charm"
-  },
+  "input": "ars_nouveau:wixie_charm",
   "matter": [
     {
       "type": "replication:earth",

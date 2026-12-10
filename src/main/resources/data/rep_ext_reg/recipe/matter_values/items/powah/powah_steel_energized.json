@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "powah:steel_energized"
-  },
+  "input": "powah:steel_energized",
   "matter": [
     {
       "type": "replication:metallic",

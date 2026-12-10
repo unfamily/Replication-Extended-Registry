@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:creative_source_jar"
-  },
+  "input": "ars_nouveau:creative_source_jar",
   "matter": [
     {
       "type": "replication:earth",

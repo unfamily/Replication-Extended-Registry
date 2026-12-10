@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:glyph_extend_time"
-  },
+  "input": "ars_nouveau:glyph_extend_time",
   "matter": [
     {
       "type": "replication:earth",

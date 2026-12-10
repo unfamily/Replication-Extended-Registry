@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:deathworm_chitin_yellow"
-  },
+  "input": "iceandfire:deathworm_chitin_yellow",
   "matter": [
     {
       "type": "replication:organic",

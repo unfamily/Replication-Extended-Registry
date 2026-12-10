@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanismgenerators:deuterium_bucket"
-  },
+  "input": "mekanismgenerators:deuterium_bucket",
   "matter": [
     {
       "type": "replication:earth",

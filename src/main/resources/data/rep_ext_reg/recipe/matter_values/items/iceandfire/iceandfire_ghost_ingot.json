@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:ghost_ingot"
-  },
+  "input": "iceandfire:ghost_ingot",
   "matter": [
     {
       "type": "replication:organic",

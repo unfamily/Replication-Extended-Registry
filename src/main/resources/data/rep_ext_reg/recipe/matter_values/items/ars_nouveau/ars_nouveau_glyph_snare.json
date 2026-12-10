@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:glyph_snare"
-  },
+  "input": "ars_nouveau:glyph_snare",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "tombstone:grave_dust"
-  },
+  "input": "tombstone:grave_dust",
   "matter": [
     {
       "type": "replication:earth",

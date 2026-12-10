@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "megacells:mega_source_cell_housing"
-  },
+  "input": "megacells:mega_source_cell_housing",
   "matter": [
     {
       "type": "replication:earth",

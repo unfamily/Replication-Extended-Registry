@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:conjuration_essence"
-  },
+  "input": "ars_nouveau:conjuration_essence",
   "matter": [
     {
       "type": "replication:earth",

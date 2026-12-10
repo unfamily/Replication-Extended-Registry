@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:wildwood_boots"
-  },
+  "input": "rootsclassic:wildwood_boots",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "productivebees:wither_skull_chip"
-  },
+  "input": "productivebees:wither_skull_chip",
   "matter": [
     {
       "type": "replication:earth",

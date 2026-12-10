@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:glyph_pantomime"
-  },
+  "input": "ars_nouveau:glyph_pantomime",
   "matter": [
     {
       "type": "replication:earth",

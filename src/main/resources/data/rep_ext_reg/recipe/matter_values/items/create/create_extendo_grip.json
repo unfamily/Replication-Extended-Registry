@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:extendo_grip"
-  },
+  "input": "create:extendo_grip",
   "matter": [
     {
       "type": "replication:earth",

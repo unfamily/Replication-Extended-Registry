@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:thread_amethyst_golem"
-  },
+  "input": "ars_nouveau:thread_amethyst_golem",
   "matter": [
     {
       "type": "replication:earth",

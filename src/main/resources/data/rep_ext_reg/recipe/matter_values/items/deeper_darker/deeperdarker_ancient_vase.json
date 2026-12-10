@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:ancient_vase"
-  },
+  "input": "deeperdarker:ancient_vase",
   "matter": [
     {
       "type": "replication:earth",

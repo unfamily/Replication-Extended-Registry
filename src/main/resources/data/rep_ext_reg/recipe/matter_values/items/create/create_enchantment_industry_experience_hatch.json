@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create_enchantment_industry:experience_hatch"
-  },
+  "input": "create_enchantment_industry:experience_hatch",
   "matter": [
     {
       "type": "replication:earth",

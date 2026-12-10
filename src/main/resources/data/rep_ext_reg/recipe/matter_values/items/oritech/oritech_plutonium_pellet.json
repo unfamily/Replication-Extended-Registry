@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "oritech:plutonium_pellet"
-  },
+  "input": "oritech:plutonium_pellet",
   "matter": [
     {
       "type": "replication:metallic",

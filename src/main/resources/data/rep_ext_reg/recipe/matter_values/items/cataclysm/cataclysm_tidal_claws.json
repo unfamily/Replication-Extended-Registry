@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:tidal_claws"
-  },
+  "input": "cataclysm:tidal_claws",
   "matter": [
     {
       "type": "replication:earth",

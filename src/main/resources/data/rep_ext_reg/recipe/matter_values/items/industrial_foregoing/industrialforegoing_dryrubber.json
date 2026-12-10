@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:dryrubber"
-  },
+  "input": "industrialforegoing:dryrubber",
   "matter": [
     {
       "type": "replication:earth",

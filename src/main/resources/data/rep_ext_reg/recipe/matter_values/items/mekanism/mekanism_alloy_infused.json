@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mekanism:alloy_infused"
-  },
+  "input": "mekanism:alloy_infused",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "extendedae:crystal_fixer"
-  },
+  "input": "extendedae:crystal_fixer",
   "matter": [
     {
       "type": "replication:earth",

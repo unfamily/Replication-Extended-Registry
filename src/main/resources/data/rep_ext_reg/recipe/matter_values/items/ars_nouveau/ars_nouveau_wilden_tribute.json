@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:wilden_tribute"
-  },
+  "input": "ars_nouveau:wilden_tribute",
   "matter": [
     {
       "type": "replication:earth",

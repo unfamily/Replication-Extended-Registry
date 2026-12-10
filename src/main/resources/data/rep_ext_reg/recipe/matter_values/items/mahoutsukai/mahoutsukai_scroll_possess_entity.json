@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "mahoutsukai:scroll_possess_entity"
-  },
+  "input": "mahoutsukai:scroll_possess_entity",
   "matter": [
     {
       "type": "replication:earth",

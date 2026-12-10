@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "createaddition:seed_oil_bucket"
-  },
+  "input": "createaddition:seed_oil_bucket",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "deeperdarker:glowing_grass"
-  },
+  "input": "deeperdarker:glowing_grass",
   "matter": [
     {
       "type": "replication:organic",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "iceandfire:sea_serpent_scales_teal"
-  },
+  "input": "iceandfire:sea_serpent_scales_teal",
   "matter": [
     {
       "type": "replication:organic",

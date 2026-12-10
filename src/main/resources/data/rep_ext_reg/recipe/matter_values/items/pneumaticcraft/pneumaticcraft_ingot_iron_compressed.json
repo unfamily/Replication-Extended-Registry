@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "pneumaticcraft:ingot_iron_compressed"
-  },
+  "input": "pneumaticcraft:ingot_iron_compressed",
   "matter": [
     {
       "type": "replication:metallic",

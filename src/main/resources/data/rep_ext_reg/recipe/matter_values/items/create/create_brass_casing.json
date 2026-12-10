@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:brass_casing"
-  },
+  "input": "create:brass_casing",
   "matter": [
     {
       "type": "replication:earth",

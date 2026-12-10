@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:battlemage_leggings"
-  },
+  "input": "ars_nouveau:battlemage_leggings",
   "matter": [
     {
       "type": "replication:earth",

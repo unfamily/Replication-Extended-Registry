@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "rootsclassic:verdant_sprig"
-  },
+  "input": "rootsclassic:verdant_sprig",
   "matter": [
     {
       "type": "replication:earth",

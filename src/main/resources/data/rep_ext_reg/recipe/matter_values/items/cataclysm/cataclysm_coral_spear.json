@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:coral_spear"
-  },
+  "input": "cataclysm:coral_spear",
   "matter": [
     {
       "type": "replication:earth",

@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "tombstone:essence_of_undeath"
-  },
+  "input": "tombstone:essence_of_undeath",
   "matter": [
     {
       "type": "replication:earth",

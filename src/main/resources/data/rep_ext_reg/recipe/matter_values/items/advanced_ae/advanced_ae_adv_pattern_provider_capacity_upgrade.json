@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "advanced_ae:adv_pattern_provider_capacity_upgrade"
-  },
+  "input": "advanced_ae:adv_pattern_provider_capacity_upgrade",
   "matter": [
     {
       "type": "replication:earth",

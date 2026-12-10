@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create:potato_cannon"
-  },
+  "input": "create:potato_cannon",
   "matter": [
     {
       "type": "replication:earth",

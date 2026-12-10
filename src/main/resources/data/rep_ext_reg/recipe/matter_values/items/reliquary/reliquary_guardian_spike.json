@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "reliquary:guardian_spike"
-  },
+  "input": "reliquary:guardian_spike",
   "matter": [
     {
       "type": "replication:organic",

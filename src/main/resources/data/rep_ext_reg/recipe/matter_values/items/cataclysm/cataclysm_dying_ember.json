@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "cataclysm:dying_ember"
-  },
+  "input": "cataclysm:dying_ember",
   "matter": [
     {
       "type": "replication:earth",

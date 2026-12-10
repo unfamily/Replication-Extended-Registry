@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:dark_power_gem"
-  },
+  "input": "evilcraft:dark_power_gem",
   "matter": [
     {
       "type": "replication:organic",

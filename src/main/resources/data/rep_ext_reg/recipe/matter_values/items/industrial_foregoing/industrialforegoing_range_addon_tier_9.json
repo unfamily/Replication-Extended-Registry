@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "industrialforegoing:range_addon_tier_9"
-  },
+  "input": "industrialforegoing:range_addon_tier_9",
   "matter": [
     {
       "type": "replication:metallic",

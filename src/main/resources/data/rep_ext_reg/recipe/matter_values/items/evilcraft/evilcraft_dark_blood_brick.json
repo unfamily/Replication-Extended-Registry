@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:dark_blood_brick"
-  },
+  "input": "evilcraft:dark_blood_brick",
   "matter": [
     {
       "type": "replication:earth",

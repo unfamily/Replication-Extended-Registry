@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "evilcraft:origins_of_darkness"
-  },
+  "input": "evilcraft:origins_of_darkness",
   "matter": [
     {
       "type": "replication:earth",

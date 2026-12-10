@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "create_enchantment_industry:experience_cake_base"
-  },
+  "input": "create_enchantment_industry:experience_cake_base",
   "matter": [
     {
       "type": "replication:earth",

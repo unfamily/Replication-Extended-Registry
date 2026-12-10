@@ -6,9 +6,7 @@
     }
   ],
   "type": "replication:matter_value",
-  "input": {
-    "item": "ars_nouveau:jar_of_light"
-  },
+  "input": "ars_nouveau:jar_of_light",
   "matter": [
     {
       "type": "replication:earth",
