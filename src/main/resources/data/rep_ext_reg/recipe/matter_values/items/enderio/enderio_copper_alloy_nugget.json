@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enderio:copper_alloy_nugget"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:copper_alloy_nugget"

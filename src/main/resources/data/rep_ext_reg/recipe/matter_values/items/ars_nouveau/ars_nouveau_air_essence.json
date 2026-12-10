@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "ars_nouveau:air_essence"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ars_nouveau:air_essence"

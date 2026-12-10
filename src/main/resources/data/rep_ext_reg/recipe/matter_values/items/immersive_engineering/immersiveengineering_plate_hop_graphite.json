@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "immersiveengineering:plate_hop_graphite"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:plate_hop_graphite"

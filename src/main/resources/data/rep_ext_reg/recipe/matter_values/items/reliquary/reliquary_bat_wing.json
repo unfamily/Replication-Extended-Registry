@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "reliquary:bat_wing"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "reliquary:bat_wing"

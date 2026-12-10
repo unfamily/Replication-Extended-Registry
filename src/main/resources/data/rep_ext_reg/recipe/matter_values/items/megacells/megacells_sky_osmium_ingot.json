@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "megacells:sky_osmium_ingot"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "megacells:sky_osmium_ingot"

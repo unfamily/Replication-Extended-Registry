@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "extendedae:ex_inscriber"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:ex_inscriber"

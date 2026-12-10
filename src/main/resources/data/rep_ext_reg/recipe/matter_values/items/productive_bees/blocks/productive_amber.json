@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "productivebees:amber"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "productivebees:amber" },
   "matter": [

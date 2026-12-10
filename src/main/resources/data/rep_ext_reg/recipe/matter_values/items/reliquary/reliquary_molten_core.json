@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "reliquary:molten_core"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "reliquary:molten_core"

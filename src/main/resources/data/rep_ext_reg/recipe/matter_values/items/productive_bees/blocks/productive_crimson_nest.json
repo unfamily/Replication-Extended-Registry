@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "productivebees:crimson_bee_nest"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "productivebees:crimson_bee_nest" },
   "matter": [

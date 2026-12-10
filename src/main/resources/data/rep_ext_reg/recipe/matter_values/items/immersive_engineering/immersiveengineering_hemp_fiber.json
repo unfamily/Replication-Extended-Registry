@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "immersiveengineering:hemp_fiber"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:hemp_fiber"

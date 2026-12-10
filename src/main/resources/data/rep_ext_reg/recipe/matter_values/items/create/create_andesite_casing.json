@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "create:andesite_casing"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:andesite_casing"

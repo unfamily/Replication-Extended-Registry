@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "fluxnetworks:flux_dust"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "fluxnetworks:flux_dust" },
   "matter": [

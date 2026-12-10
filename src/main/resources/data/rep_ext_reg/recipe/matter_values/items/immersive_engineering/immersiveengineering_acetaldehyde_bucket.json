@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "immersiveengineering:acetaldehyde_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:acetaldehyde_bucket"

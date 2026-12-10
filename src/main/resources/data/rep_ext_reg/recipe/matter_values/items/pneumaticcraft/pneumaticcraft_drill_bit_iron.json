@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "pneumaticcraft:drill_bit_iron"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "pneumaticcraft:drill_bit_iron"

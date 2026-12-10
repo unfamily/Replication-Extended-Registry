@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "create_aquatic_ambitions:calcium_rich_powder"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create_aquatic_ambitions:calcium_rich_powder"

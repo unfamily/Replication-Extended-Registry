@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "create:copper_casing"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:copper_casing"

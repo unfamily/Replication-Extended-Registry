@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "iceandfire:amphithere_feather"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:amphithere_feather"

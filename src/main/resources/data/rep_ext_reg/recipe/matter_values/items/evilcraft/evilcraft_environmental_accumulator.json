@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "evilcraft:environmental_accumulator"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:environmental_accumulator"

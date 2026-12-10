@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "actuallyadditions:palis_crystal_cluster"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "actuallyadditions:palis_crystal_cluster"

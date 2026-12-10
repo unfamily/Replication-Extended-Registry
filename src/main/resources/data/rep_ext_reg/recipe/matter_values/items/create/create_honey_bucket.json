@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "create:honey_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:honey_bucket"

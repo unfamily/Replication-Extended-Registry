@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "rootsclassic:sylvan_boots"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:sylvan_boots"

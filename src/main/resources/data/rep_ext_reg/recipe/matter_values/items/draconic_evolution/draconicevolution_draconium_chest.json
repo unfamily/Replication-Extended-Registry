@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "draconicevolution:draconium_chest"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "draconicevolution:draconium_chest"

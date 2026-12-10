@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "productivebees:spawn_egg_creeper_bee"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "productivebees:spawn_egg_creeper_bee" },
   "matter": [

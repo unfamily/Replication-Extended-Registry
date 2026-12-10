@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "hostilenetworks:end_prediction"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "hostilenetworks:end_prediction"

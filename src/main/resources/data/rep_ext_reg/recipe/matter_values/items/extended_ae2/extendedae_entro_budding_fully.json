@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "extendedae:entro_budding_fully"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:entro_budding_fully"

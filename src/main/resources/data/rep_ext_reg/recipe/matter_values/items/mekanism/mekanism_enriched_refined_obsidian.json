@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mekanism:enriched_refined_obsidian"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanism:enriched_refined_obsidian"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "actuallyadditions:emeradic_crystal_cluster"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "actuallyadditions:emeradic_crystal_cluster"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "synergy:waste"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "synergy:waste" },
   "matter": [

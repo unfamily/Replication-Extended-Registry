@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "the_bumblezone:ancient_wax_diamond"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "the_bumblezone:ancient_wax_diamond"

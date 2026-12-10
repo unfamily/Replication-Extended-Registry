@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "modern_industrialization:lapis_tiny_dust"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "modern_industrialization:lapis_tiny_dust"

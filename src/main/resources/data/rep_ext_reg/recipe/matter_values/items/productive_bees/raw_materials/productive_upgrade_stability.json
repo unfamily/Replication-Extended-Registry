@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "productivelib:upgrade_stability"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "productivelib:upgrade_stability" },
   "matter": [

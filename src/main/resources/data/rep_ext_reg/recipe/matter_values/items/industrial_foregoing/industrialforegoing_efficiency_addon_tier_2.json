@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:efficiency_addon_tier_2"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "industrialforegoing:efficiency_addon_tier_2"

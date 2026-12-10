@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "draconicevolution:wyvern_axe"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "draconicevolution:wyvern_axe"

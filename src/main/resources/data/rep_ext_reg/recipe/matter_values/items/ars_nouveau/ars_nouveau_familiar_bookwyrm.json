@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "ars_nouveau:familiar_bookwyrm"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ars_nouveau:familiar_bookwyrm"

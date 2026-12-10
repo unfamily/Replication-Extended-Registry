@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "ae2:medium_quartz_bud"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ae2:medium_quartz_bud"

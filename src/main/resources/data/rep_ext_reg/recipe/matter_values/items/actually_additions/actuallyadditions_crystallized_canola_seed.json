@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "actuallyadditions:crystallized_canola_seed"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "actuallyadditions:crystallized_canola_seed"

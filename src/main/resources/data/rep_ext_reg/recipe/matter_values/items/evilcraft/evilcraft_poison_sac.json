@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "evilcraft:poison_sac"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:poison_sac"

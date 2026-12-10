@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "evilcraft:exalted_crafter_empowered"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:exalted_crafter_empowered"

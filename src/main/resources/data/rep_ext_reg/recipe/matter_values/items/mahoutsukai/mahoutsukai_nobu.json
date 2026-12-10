@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mahoutsukai:nobu"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mahoutsukai:nobu"

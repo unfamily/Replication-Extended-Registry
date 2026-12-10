@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "iceandfire:hydra_heart"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:hydra_heart"

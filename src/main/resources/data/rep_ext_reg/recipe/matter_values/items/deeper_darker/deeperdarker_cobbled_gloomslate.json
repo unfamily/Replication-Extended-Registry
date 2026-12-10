@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "deeperdarker:cobbled_gloomslate"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:cobbled_gloomslate"

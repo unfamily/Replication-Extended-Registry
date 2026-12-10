@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "synergy:slime_boulds"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "synergy:slime_boulds" },
   "matter": [

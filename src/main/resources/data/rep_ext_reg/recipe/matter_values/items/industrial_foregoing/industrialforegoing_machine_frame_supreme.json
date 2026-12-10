@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:machine_frame_supreme"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "industrialforegoing:machine_frame_supreme"

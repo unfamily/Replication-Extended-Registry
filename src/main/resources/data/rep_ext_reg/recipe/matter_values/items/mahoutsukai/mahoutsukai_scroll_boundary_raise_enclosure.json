@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mahoutsukai:scroll_boundary_raise_enclosure"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mahoutsukai:scroll_boundary_raise_enclosure"

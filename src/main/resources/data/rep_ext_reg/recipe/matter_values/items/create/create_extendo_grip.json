@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "create:extendo_grip"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:extendo_grip"

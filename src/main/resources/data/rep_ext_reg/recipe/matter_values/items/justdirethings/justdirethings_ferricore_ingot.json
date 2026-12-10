@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "justdirethings:ferricore_ingot"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "justdirethings:ferricore_ingot"

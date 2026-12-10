@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "iceandfire:dragonegg_white"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:dragonegg_white"

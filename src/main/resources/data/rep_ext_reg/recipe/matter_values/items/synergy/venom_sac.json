@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "synergy:venom_sac"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "synergy:venom_sac" },
   "matter": [

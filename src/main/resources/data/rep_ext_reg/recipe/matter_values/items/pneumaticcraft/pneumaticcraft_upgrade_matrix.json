@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "pneumaticcraft:upgrade_matrix"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "pneumaticcraft:upgrade_matrix"

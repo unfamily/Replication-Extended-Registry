@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "extendedae:active_formation_plane"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:active_formation_plane"

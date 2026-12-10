@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "tombstone:essence_of_undeath"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "tombstone:essence_of_undeath"

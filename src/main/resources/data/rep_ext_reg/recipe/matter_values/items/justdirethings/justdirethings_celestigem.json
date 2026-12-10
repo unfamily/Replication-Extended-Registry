@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "justdirethings:celestigem"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "justdirethings:celestigem"

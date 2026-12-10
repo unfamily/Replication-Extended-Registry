@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enderio:fire_water_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:fire_water_bucket"

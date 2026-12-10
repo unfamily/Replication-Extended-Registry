@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "cataclysm:infernal_forge"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:infernal_forge"

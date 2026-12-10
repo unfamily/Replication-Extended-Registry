@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enderio:conductive_alloy_nugget"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:conductive_alloy_nugget"

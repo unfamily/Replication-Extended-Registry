@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "ars_nouveau:potion_flask_extend_time"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "ars_nouveau:potion_flask_extend_time"

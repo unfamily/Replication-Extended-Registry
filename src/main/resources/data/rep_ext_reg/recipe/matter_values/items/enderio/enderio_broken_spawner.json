@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enderio:broken_spawner"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:broken_spawner"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "evilcraft:condensed_blood"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:condensed_blood"

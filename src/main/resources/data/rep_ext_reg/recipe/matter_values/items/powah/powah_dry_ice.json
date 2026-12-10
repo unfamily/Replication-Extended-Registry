@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "powah:dry_ice"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "powah:dry_ice"

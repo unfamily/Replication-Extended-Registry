@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "oritech:dubios_container"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "oritech:dubios_container"

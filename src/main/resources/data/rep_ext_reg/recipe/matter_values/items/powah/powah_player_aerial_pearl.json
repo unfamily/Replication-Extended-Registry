@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "powah:player_aerial_pearl"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "powah:player_aerial_pearl"

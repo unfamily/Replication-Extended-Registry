@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "rootsclassic:nightshade"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:nightshade"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "iceandfire:pixie_jar_0"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:pixie_jar_0"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "create:honeyed_apple"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:honeyed_apple"

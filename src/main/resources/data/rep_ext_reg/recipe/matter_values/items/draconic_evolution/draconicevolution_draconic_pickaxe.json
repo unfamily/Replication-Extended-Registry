@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "draconicevolution:draconic_pickaxe"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "draconicevolution:draconic_pickaxe"

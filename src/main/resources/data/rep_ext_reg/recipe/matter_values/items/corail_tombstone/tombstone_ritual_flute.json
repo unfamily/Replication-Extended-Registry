@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "tombstone:ritual_flute"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "tombstone:ritual_flute"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "actuallyadditions:ethetic_white_block"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "actuallyadditions:ethetic_white_block"

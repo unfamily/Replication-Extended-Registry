@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "sophisticatedbackpacks:netherite_backpack"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "sophisticatedbackpacks:netherite_backpack"

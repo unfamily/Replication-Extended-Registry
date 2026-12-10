@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "productivebees:draconic_dust"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "productivebees:draconic_dust" },
   "matter": [

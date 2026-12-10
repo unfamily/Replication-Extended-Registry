@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "megacells:printed_accumulation_processor"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "megacells:printed_accumulation_processor"

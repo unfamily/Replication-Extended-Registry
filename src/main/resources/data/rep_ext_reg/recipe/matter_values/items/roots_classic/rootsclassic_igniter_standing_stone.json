@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "rootsclassic:igniter_standing_stone"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:igniter_standing_stone"

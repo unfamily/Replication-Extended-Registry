@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "advanced_ae:adv_pattern_provider_capacity_upgrade"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "advanced_ae:adv_pattern_provider_capacity_upgrade"

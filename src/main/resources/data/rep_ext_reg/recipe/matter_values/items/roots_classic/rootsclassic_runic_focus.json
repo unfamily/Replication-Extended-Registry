@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "rootsclassic:runic_focus"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:runic_focus"

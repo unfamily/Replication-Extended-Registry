@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "advanced_ae:printed_quantum_processor"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "advanced_ae:printed_quantum_processor"

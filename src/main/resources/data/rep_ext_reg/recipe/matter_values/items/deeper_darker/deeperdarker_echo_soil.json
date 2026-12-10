@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "deeperdarker:echo_soil"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:echo_soil"

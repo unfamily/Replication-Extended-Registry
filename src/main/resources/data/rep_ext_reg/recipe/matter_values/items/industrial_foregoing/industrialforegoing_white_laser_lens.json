@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:white_laser_lens"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "industrialforegoing:white_laser_lens"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mekanism:advanced_control_circuit"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mekanism:advanced_control_circuit"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "createaddition:biomass"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "createaddition:biomass"

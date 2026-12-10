@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "deeperdarker:infested_sculk"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:infested_sculk"

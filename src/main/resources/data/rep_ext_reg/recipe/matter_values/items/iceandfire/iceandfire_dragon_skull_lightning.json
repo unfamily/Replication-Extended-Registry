@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "iceandfire:dragon_skull_lightning"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:dragon_skull_lightning"

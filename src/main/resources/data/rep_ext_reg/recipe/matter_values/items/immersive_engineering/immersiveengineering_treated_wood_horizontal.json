@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "immersiveengineering:treated_wood_horizontal"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:treated_wood_horizontal"

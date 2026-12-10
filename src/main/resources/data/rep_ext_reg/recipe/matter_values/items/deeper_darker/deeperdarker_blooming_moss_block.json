@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "deeperdarker:blooming_moss_block"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:blooming_moss_block"

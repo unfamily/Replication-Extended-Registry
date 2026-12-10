@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoingsouls:soul_surge"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "industrialforegoingsouls:soul_surge"

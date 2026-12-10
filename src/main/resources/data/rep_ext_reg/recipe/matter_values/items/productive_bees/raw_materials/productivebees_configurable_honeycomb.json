@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "productivebees:configurable_honeycomb"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "productivebees:configurable_honeycomb"

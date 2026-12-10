@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "deeperdarker:blooming_sculk_stone"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "deeperdarker:blooming_sculk_stone"

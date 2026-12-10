@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "the_bumblezone"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "tag": "the_bumblezone:carvable_wax"

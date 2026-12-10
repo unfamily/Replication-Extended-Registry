@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mahoutsukai:murky_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mahoutsukai:murky_bucket"

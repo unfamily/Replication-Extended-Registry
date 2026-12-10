@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "create:blaze_cake"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:blaze_cake"

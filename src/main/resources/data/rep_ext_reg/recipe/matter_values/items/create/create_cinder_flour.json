@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "create:cinder_flour"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create:cinder_flour"

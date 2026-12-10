@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "create_hypertube:tube_scanner_attachment"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "create_hypertube:tube_scanner_attachment"

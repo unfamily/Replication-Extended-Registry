@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "justdirethings:refined_t3_fluid_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "justdirethings:refined_t3_fluid_bucket"

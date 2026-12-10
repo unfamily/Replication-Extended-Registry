@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "synergy:ghoul_heart"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "synergy:ghoul_heart" },
   "matter": [

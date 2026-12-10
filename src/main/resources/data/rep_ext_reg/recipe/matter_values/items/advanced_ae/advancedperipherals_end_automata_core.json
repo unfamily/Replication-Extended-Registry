@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "advancedperipherals:end_automata_core"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "advancedperipherals:end_automata_core"

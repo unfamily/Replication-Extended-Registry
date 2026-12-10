@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "rootsclassic:living_axe"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "rootsclassic:living_axe"

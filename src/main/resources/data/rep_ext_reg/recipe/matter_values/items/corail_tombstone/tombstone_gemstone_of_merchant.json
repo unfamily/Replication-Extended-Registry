@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "tombstone:gemstone_of_merchant"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "tombstone:gemstone_of_merchant"

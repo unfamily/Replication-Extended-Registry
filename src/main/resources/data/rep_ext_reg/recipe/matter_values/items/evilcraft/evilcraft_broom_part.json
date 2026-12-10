@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "evilcraft:broom_part"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:broom_part"

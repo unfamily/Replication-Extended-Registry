@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enderio:liquid_sunshine_bucket"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "enderio:liquid_sunshine_bucket"

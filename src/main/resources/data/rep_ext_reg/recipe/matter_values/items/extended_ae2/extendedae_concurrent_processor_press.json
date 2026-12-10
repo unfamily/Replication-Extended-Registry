@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "extendedae:concurrent_processor_press"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "extendedae:concurrent_processor_press"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "oritech:fluxite"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "oritech:fluxite"

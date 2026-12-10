@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "reliquary:nebulous_heart"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "reliquary:nebulous_heart"

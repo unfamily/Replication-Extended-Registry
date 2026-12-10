@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "advanced_ae:quantum_alloy_plate"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "advanced_ae:quantum_alloy_plate"

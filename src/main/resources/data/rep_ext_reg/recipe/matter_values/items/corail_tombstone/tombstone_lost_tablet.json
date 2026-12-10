@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "tombstone:lost_tablet"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "tombstone:lost_tablet"

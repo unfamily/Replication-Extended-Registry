@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "powah:charged_snowball"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "powah:charged_snowball"

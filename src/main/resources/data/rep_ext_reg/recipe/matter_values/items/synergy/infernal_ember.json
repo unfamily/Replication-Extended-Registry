@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "synergy:infernal_ember"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "synergy:infernal_ember" },
   "matter": [

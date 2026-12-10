@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "cataclysm:gauntlet_of_guard"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:gauntlet_of_guard"

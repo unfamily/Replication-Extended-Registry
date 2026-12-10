@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "iceandfire:deathworm_egg"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "iceandfire:deathworm_egg"

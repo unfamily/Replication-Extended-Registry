@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "synergy:zombie_liver"
+    }
+  ],
   "type": "replication:matter_value",
   "input": { "item": "synergy:zombie_liver" },
   "matter": [

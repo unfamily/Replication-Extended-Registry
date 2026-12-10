@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "supplementaries:suspicious_gravel_bricks"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "supplementaries:suspicious_gravel_bricks"

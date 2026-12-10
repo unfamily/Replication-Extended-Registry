@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "actuallyadditions:water_bowl"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "actuallyadditions:water_bowl"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mahoutsukai:scroll_boundary_displacement"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "mahoutsukai:scroll_boundary_displacement"

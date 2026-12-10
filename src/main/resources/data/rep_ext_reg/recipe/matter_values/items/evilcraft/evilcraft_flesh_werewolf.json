@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "evilcraft:flesh_werewolf"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "evilcraft:flesh_werewolf"

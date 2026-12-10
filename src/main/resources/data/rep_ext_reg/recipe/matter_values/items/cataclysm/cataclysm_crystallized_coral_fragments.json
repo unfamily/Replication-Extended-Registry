@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "cataclysm:crystallized_coral_fragments"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "cataclysm:crystallized_coral_fragments"

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "immersiveengineering:bullet_dragons_breath"
+    }
+  ],
   "type": "replication:matter_value",
   "input": {
     "item": "immersiveengineering:bullet_dragons_breath"
